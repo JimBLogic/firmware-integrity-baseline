@@ -1,0 +1,48 @@
+# Firmware Integrity Baseline (FIB)
+
+[Español](README.es.md) · [English](README.md) · [Portfolio de JimBLogic](https://jimblogic.github.io/)
+
+> **Investigación experimental · vista previa de documentación pública (29/12/2026).** Aquí no se distribuyen herramientas ejecutables, inventarios, registros privados ni imágenes de firmware. No es un detector de malware ni una atestación de integridad.
+
+## Por qué existe
+
+El firmware es difícil de evaluar con las herramientas habituales del sistema operativo. FIB investiga cómo documentar lo que comunica un ordenador, comparar observaciones a lo largo del tiempo y determinar cuándo consultar documentación oficial del fabricante o a un especialista. No afirma que un dispositivo esté limpio ni infectado.
+
+**Empieza aquí:** [Introducción de tres minutos](guides/intro.es.md) · [Glosario](guides/glossary.es.md).
+
+## Visión visual
+
+![Hardware, firmware, sistema operativo y aplicaciones son capas distintas.](media/layers.es.svg)
+
+![Ámbito de la evidencia y límites de confianza.](media/evidence.es.svg)
+
+![Revisión de solo lectura: observación, comparación y decisión siguiente.](media/workflow.es.svg)
+
+![Las observaciones comparables no demuestran integridad física.](media/comparison.es.svg)
+
+## Qué está demostrado y qué no
+
+| Evidencia | Estado |
+| --- | --- |
+| Flujo conceptual y documentación bilingüe | Publicados en esta vista previa |
+| Candidata de investigación anterior | Se registraron 129 pruebas offline y 123.500 muestras sintéticas no únicas en un ejercicio histórico. Esta publicación no reproduce esos resultados de forma independiente. |
+| Comprobaciones físicas Q01–Q10 en Windows 11, Debian y Raspberry Pi | Pendientes |
+| Autenticidad del firmware instalado, persistencia maliciosa o ausencia de compromiso | No demostradas |
+| Elevación automática, flasheo, reparación o remediación | No se incluyen |
+
+## Próximos hitos previstos
+
+1. Publicar una implementación de investigación de solo lectura, acotada y revisada de manera independiente, junto a pruebas sintéticas.
+2. Realizar comprobaciones nativas en dispositivos autorizados Windows, Debian y Raspberry Pi. Registrar únicamente evidencia minimizada y saneada.
+3. Revisar falsos positivos, datos ausentes y limitaciones antes de afirmar capacidades operativas.
+
+No subas inventarios reales, registros, números de serie, claves ni capturas específicas de dispositivos a incidencias públicas. Si tienes dudas, contacta con un especialista desde un dispositivo de confianza. Cualquier mantenimiento o actualización de firmware es una decisión separada, conforme a las indicaciones del fabricante.
+
+## Lecturas recomendadas
+
+- [NIST SP 800-193: directrices de resiliencia del firmware](https://csrc.nist.gov/pubs/sp/800/193/final)
+- [Documentación de seguridad de Windows](https://learn.microsoft.com/es-es/windows/security/)
+- [Documentación del kernel Linux](https://docs.kernel.org/)
+- [Documentación de Raspberry Pi](https://www.raspberrypi.com/documentation/)
+
+Esta vista previa pública es una edición de documentación independiente y seleccionada. Aún no se le ha asignado una licencia de código abierto.

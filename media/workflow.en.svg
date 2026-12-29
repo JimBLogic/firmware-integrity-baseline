@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="860" viewBox="0 0 740 860" role="img" aria-labelledby="title desc" xml:lang="en">
+<title id="title">From evidence to decision</title><desc id="desc">Read-only review flow. HOLD or unauthorized candidate; no automatic update.</desc>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#475569"/></marker></defs>
+<rect x="1" y="1" width="738" height="858" rx="22" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+<text x="36" y="44" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#1D4ED8" text-anchor="start">FIB / CONCEPT MAP</text>
+<text x="36" y="90" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#172B4D" text-anchor="start">From evidence to decision</text>
+<rect x="36" y="120" width="668" height="90" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+<text x="56" y="157" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#1D4ED8" text-anchor="start">01</text>
+<text x="110" y="157" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" fill="#172B4D" text-anchor="start">Observe and save</text>
+<text x="110" y="189" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" fill="#172B4D" text-anchor="start">Authorized device · private data</text>
+<line x1="370" y1="210" x2="370" y2="231" stroke="#475569" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="36" y="231" width="668" height="90" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+<text x="56" y="268" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#1D4ED8" text-anchor="start">02</text>
+<text x="110" y="268" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" fill="#172B4D" text-anchor="start">Choose one component</text>
+<text x="110" y="300" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" fill="#172B4D" text-anchor="start">Exact model and revision</text>
+<line x1="370" y1="321" x2="370" y2="342" stroke="#475569" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="36" y="342" width="668" height="90" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+<text x="56" y="379" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#1D4ED8" text-anchor="start">03</text>
+<text x="110" y="379" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" fill="#172B4D" text-anchor="start">Corroborate</text>
+<text x="110" y="411" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" fill="#172B4D" text-anchor="start">OEM advisory · hash · recovery plan</text>
+<line x1="370" y1="432" x2="370" y2="453" stroke="#475569" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="36" y="453" width="668" height="86" rx="16" fill="#F5F3FF" stroke="#6D28D9" stroke-width="2"/>
+<text x="370" y="485" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#6D28D9" text-anchor="middle">Does it meet the v0.2 review gate?</text>
+<text x="370" y="515" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" fill="#172B4D" text-anchor="middle">Identity · advisory · hash · recovery</text>
+<line x1="370" y1="539" x2="370" y2="563" stroke="#475569" stroke-width="3"/>
+<line x1="190" y1="563" x2="550" y2="563" stroke="#475569" stroke-width="3"/>
+<line x1="190" y1="563" x2="190" y2="595" stroke="#475569" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="550" y1="563" x2="550" y2="595" stroke="#475569" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="152" y="586" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#92400E" text-anchor="middle">NO</text>
+<text x="507" y="586" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#6D28D9" text-anchor="middle">YES</text>
+<rect x="36" y="600" width="310" height="130" rx="16" fill="#FFF4E5" stroke="#92400E" stroke-width="2"/>
+<text x="191" y="638" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" fill="#92400E" text-anchor="middle">HOLD</text>
+<text x="191" y="674" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#172B4D" text-anchor="middle">Resolve gaps</text>
+<text x="191" y="705" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#172B4D" text-anchor="middle">or contradictions</text>
+<rect x="394" y="600" width="310" height="130" rx="16" fill="#F5F3FF" stroke="#6D28D9" stroke-width="2"/>
+<text x="549" y="638" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#6D28D9" text-anchor="middle">UPDATE_CANDIDATE</text>
+<text x="549" y="674" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#172B4D" text-anchor="middle">Not authorized</text>
+<text x="549" y="705" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#172B4D" text-anchor="middle">Assertions only</text>
+<rect x="36" y="752" width="668" height="78" rx="16" fill="#F1F5F9" stroke="#475569" stroke-width="2"/>
+<text x="56" y="785" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#172B4D" text-anchor="start">Neither path executes an update.</text>
+<text x="56" y="812" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" fill="#172B4D" text-anchor="start">Real intervention requires separate approval.</text>
+</svg>

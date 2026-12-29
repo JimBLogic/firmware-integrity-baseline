@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="940" viewBox="0 0 740 940" role="img" aria-labelledby="title desc" xml:lang="en">
+<title id="title">Evidence, not a score</title><desc id="desc">Six illustrative groups of evidence from the fifteen-track matrix, each with its own limits.</desc>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#475569"/></marker></defs>
+<rect x="1" y="1" width="738" height="938" rx="22" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+<text x="36" y="44" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#1D4ED8" text-anchor="start">FIB / CONCEPT MAP</text>
+<text x="36" y="90" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#172B4D" text-anchor="start">Evidence, not a score</text>
+<rect x="36" y="120" width="668" height="106" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+<rect x="49" y="132" width="54" height="54" rx="12" fill="#EAF1FF" stroke="#1D4ED8" stroke-width="2"/>
+<text x="76" y="168" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#1D4ED8" text-anchor="middle">01</text>
+<text x="119" y="151" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#172B4D" text-anchor="start">Identity</text>
+<text x="119" y="182" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#172B4D" text-anchor="start">Reported model/revision</text>
+<text x="119" y="211" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" fill="#475569" text-anchor="start">Not hardware authenticity</text>
+<rect x="36" y="238" width="668" height="106" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+<rect x="49" y="250" width="54" height="54" rx="12" fill="#EAF1FF" stroke="#1D4ED8" stroke-width="2"/>
+<text x="76" y="286" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#1D4ED8" text-anchor="middle">02</text>
+<text x="119" y="269" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#172B4D" text-anchor="start">Controls</text>
+<text x="119" y="300" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#172B4D" text-anchor="start">Boot/TPM status</text>
+<text x="119" y="329" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" fill="#475569" text-anchor="start">Not all layers verified</text>
+<rect x="36" y="356" width="668" height="106" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+<rect x="49" y="368" width="54" height="54" rx="12" fill="#EAF1FF" stroke="#1D4ED8" stroke-width="2"/>
+<text x="76" y="404" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#1D4ED8" text-anchor="middle">03</text>
+<text x="119" y="387" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#172B4D" text-anchor="start">Advisories and support</text>
+<text x="119" y="418" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#172B4D" text-anchor="start">Official source and applicability</text>
+<text x="119" y="447" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" fill="#475569" text-anchor="start">Not proof of infection</text>
+<rect x="36" y="474" width="668" height="106" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+<rect x="49" y="486" width="54" height="54" rx="12" fill="#EAF1FF" stroke="#1D4ED8" stroke-width="2"/>
+<text x="76" y="522" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#1D4ED8" text-anchor="middle">04</text>
+<text x="119" y="505" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#172B4D" text-anchor="start">Package</text>
+<text x="119" y="536" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#172B4D" text-anchor="start">Reference, hash and signature differ</text>
+<text x="119" y="565" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" fill="#475569" text-anchor="start">Not installed firmware</text>
+<rect x="36" y="592" width="668" height="106" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+<rect x="49" y="604" width="54" height="54" rx="12" fill="#EAF1FF" stroke="#1D4ED8" stroke-width="2"/>
+<text x="76" y="640" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#1D4ED8" text-anchor="middle">05</text>
+<text x="119" y="623" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#172B4D" text-anchor="start">Measurements</text>
+<text x="119" y="654" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#172B4D" text-anchor="start">Attestation: future research</text>
+<text x="119" y="683" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" fill="#475569" text-anchor="start">Not implemented in FIB</text>
+<rect x="36" y="710" width="668" height="106" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+<rect x="49" y="722" width="54" height="54" rx="12" fill="#EAF1FF" stroke="#1D4ED8" stroke-width="2"/>
+<text x="76" y="758" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#1D4ED8" text-anchor="middle">06</text>
+<text x="119" y="741" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#172B4D" text-anchor="start">Recovery</text>
+<text x="119" y="772" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#172B4D" text-anchor="start">Reviewed OEM plan</text>
+<text x="119" y="801" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" fill="#475569" text-anchor="start">No action executed</text>
+<rect x="36" y="836" width="668" height="74" rx="16" fill="#F1F5F9" stroke="#475569" stroke-width="2"/>
+<text x="56" y="867" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#172B4D" text-anchor="start">15 actual tracks in review-matrix.</text>
+<text x="56" y="894" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#172B4D" text-anchor="start">These six groups are not results.</text>
+</svg>

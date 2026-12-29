@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="760" viewBox="0 0 740 760" role="img" aria-labelledby="title desc" xml:lang="en">
+<title id="title">Comparison is not certification</title><desc id="desc">Synthetic examples: differing observation, evidence gained or lost; no authenticated chronology or identity.</desc>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#475569"/></marker></defs>
+<rect x="1" y="1" width="738" height="758" rx="22" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+<text x="36" y="44" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#1D4ED8" text-anchor="start">FIB / CONCEPT MAP</text>
+<text x="36" y="90" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#172B4D" text-anchor="start">Comparison is not certification</text>
+<text x="36" y="124" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#92400E" text-anchor="start">SYNTHETIC EXAMPLES</text>
+<text x="56" y="170" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#475569" text-anchor="start">REPORT 1</text>
+<text x="395" y="170" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#475569" text-anchor="start">REPORT 2</text>
+<rect x="36" y="192" width="668" height="126" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+<text x="56" y="223" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#172B4D" text-anchor="start">Secure Boot</text>
+<rect x="56" y="235" width="288" height="40" rx="9" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="2"/>
+<text x="200" y="263" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#172B4D" text-anchor="middle">ENABLED</text>
+<line x1="349" y1="255" x2="390" y2="255" stroke="#475569" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="395" y="235" width="288" height="40" rx="9" fill="#EAF1FF" stroke="#1D4ED8" stroke-width="2"/>
+<text x="539" y="263" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#1D4ED8" text-anchor="middle">DISABLED</text>
+<text x="56" y="303" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#172B4D" text-anchor="start">Observed value differs</text>
+<rect x="36" y="335" width="668" height="126" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+<text x="56" y="366" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#172B4D" text-anchor="start">TPM</text>
+<rect x="56" y="378" width="288" height="40" rx="9" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="2"/>
+<text x="200" y="406" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#172B4D" text-anchor="middle">PRESENT</text>
+<line x1="349" y1="398" x2="390" y2="398" stroke="#475569" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="395" y="378" width="288" height="40" rx="9" fill="#EAF1FF" stroke="#1D4ED8" stroke-width="2"/>
+<text x="539" y="406" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#1D4ED8" text-anchor="middle">NOT VERIFIED</text>
+<text x="56" y="446" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#172B4D" text-anchor="start">Evidence lost; TPM state unknown</text>
+<rect x="36" y="478" width="668" height="126" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+<text x="56" y="509" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#172B4D" text-anchor="start">Defender</text>
+<rect x="56" y="521" width="288" height="40" rx="9" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="2"/>
+<text x="200" y="549" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#172B4D" text-anchor="middle">NOT VERIFIED</text>
+<line x1="349" y1="541" x2="390" y2="541" stroke="#475569" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="395" y="521" width="288" height="40" rx="9" fill="#EAF1FF" stroke="#1D4ED8" stroke-width="2"/>
+<text x="539" y="549" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#1D4ED8" text-anchor="middle">ENABLED</text>
+<text x="56" y="589" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#172B4D" text-anchor="start">An observation is gained</text>
+<rect x="36" y="634" width="668" height="96" rx="16" fill="#FFF4E5" stroke="#92400E" stroke-width="2"/>
+<text x="56" y="668" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#172B4D" text-anchor="start">Equal timestamps: order is unproven.</text>
+<text x="56" y="700" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" fill="#172B4D" text-anchor="start">Neither physical identity nor integrity authenticated.</text>
+</svg>
