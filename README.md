@@ -1,5 +1,7 @@
 # Firmware Integrity Baseline (FIB)
 
+![Firmware Integrity Baseline — project banner](media/banner.en.svg)
+
 [English](README.md) · [Español](README.es.md) · [JimBLogic portfolio](https://jimblogic.github.io/)
 
 > **Experimental research · public synthetic demo (2026-12-30).** An offline program compares only its bundled fictional observations. No executable device collector, real inventories, private records, or firmware images are distributed here. This is not a malware detector or an integrity attestation.
@@ -9,6 +11,20 @@
 Firmware is difficult to assess with ordinary operating-system tools. FIB explores how to document what a computer reports, compare observations over time and determine when to consult official manufacturer documentation or a specialist. It does not claim that a device is safe or infected.
 
 **Start here:** [Three-minute introduction](guides/intro.en.md) · [Glossary](guides/glossary.en.md) · [Try the synthetic comparison lab](experiments/synthetic-comparison/README.md).
+
+## Choose your path
+
+| Path | Time | Outcome |
+| --- | --- | --- |
+| [Introduction for everyone](guides/intro.en.md) | 3 min | Distinguish firmware, software and uncertainty. |
+| [Review Windows 11](guides/windows-review.en.md) | 15–25 min | Local reported identity, Secure Boot, TPM, GPU and disk. |
+| [Debian and Raspberry Pi](guides/linux-pi-review.en.md) | 15–25 min | Distinguish physical hardware from WSL/VM and review observations. |
+| [Packages and digests](guides/package-review.en.md) | 15–20 min | Check provenance, file and limits; no installation. |
+| [Reproducible synthetic lab](experiments/synthetic-comparison/README.md) | 5–10 min | Compare fictional records; Python 3.12. |
+
+[Free and open-source tools](guides/tools.en.md) · [Local worksheet](guides/worksheet.en.md) · [Sources and attribution](guides/sources.en.md)
+
+**Educational update:** new manual review paths, not a native collector or new physical evidence. Official reference screenshot visuals identify their provenance and distinguish them from the reader's actual device. Conceptual diagrams remain labeled as such.
 
 ## Visual overview
 

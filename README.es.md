@@ -1,5 +1,7 @@
 # Firmware Integrity Baseline (FIB)
 
+![Firmware Integrity Baseline — portada del proyecto](media/banner.es.svg)
+
 [Español](README.es.md) · [English](README.md) · [Portfolio de JimBLogic](https://jimblogic.github.io/)
 
 > **Investigación experimental · demostración sintética pública (30/12/2026).** Un programa offline compara únicamente las observaciones ficticias incluidas. Aquí no se distribuye ningún recolector operativo, inventario real, registro privado ni imagen de firmware. No es un detector de malware ni una atestación de integridad.
@@ -9,6 +11,20 @@
 El firmware es difícil de evaluar con las herramientas habituales del sistema operativo. FIB investiga cómo documentar lo que comunica un ordenador, comparar observaciones a lo largo del tiempo y determinar cuándo consultar documentación oficial del fabricante o a un especialista. No afirma que un dispositivo esté limpio ni infectado.
 
 **Empieza aquí:** [Introducción de tres minutos](guides/intro.es.md) · [Glosario](guides/glossary.es.md) · [Prueba el laboratorio de comparación sintética](experiments/synthetic-comparison/README.es.md).
+
+## Elige tu ruta
+
+| Ruta | Tiempo | Resultado |
+| --- | --- | --- |
+| [Introducción para cualquiera](guides/intro.es.md) | 3 min | Distinguir firmware, software e incertidumbre. |
+| [Revisión en Windows 11](guides/windows-review.es.md) | 15–25 min | Identidad, Arranque seguro, TPM, GPU y disco declarados localmente. |
+| [Debian y Raspberry Pi](guides/linux-pi-review.es.md) | 15–25 min | Distinguir hardware físico de WSL/VM y consultar observaciones. |
+| [Paquetes y hashes](guides/package-review.es.md) | 15–20 min | Comprobar procedencia, archivo y límites; sin instalar. |
+| [Laboratorio sintético reproducible](experiments/synthetic-comparison/README.es.md) | 5–10 min | Comparación de registros ficticios; Python 3.12. |
+
+[Herramientas gratuitas y abiertas](guides/tools.es.md) · [Ficha local de revisión](guides/worksheet.es.md) · [Fuentes y atribuciones](guides/sources.es.md)
+
+**Actualización didáctica:** se añaden rutas manuales, no un colector nativo ni nuevas pruebas físicas. Las visuales con capturas oficiales identifican su procedencia y distinguen la captura del equipo propio. Los diagramas conceptuales siguen señalizados como tales.
 
 ## Visión visual
 
