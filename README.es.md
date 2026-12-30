@@ -9,27 +9,38 @@
 
 [Español](README.es.md) · [English](README.md) · [Portfolio de JimBLogic](https://jimblogic.github.io/)
 
-> **Investigación experimental · demostración sintética pública (30/12/2026).** Un programa offline compara únicamente las observaciones ficticias incluidas. Aquí no se distribuye ningún recolector operativo, inventario real, registro privado ni imagen de firmware. No es un detector de malware ni una atestación de integridad.
+> **Investigación experimental · demostración sintética pública (30/12/2026).** Las demostraciones sin conexión utilizan únicamente las observaciones ficticias incluidas. Aquí no se distribuye ningún recolector operativo, inventario real, registro privado ni imagen de firmware. No es un detector de malware ni una atestación de integridad.
 
 ## Por qué existe
 
 El firmware es difícil de evaluar con las herramientas habituales del sistema operativo. FIB investiga cómo documentar lo que comunica un ordenador, comparar observaciones a lo largo del tiempo y determinar cuándo consultar documentación oficial del fabricante o a un especialista. No afirma que un dispositivo esté limpio ni infectado.
 
-**Empieza aquí:** [Introducción de tres minutos](guides/intro.es.md) · [Glosario](guides/glossary.es.md) · [Prueba el laboratorio de comparación sintética](experiments/synthetic-comparison/README.es.md).
+**Empieza aquí:** [Casos prácticos que puedes resolver sin terminal](guides/practical-cases.es.md) · [Introducción de tres minutos](guides/intro.es.md) · [Glosario](guides/glossary.es.md).
+
+Aprende a distinguir lo que has observado, lo que has verificado y lo que todavía no sabes. Los casos prácticos no requieren acceso a ningún dispositivo, instalaciones ni cambios de configuración. No diagnostican ni el hardware ni el software.
 
 ## Elige tu ruta
 
 | Ruta | Tiempo | Resultado |
 | --- | --- | --- |
+| [Casos prácticos para todos](guides/practical-cases.es.md) | A tu ritmo | Distinguir qué demuestra la evidencia ficticia y qué no. |
 | [Introducción para cualquiera](guides/intro.es.md) | 3 min | Distinguir firmware, software e incertidumbre. |
+| [Laboratorio opcional de casos fijos](experiments/practical-cases/README.es.md) | A tu ritmo | Evaluar solo los casos ficticios incluidos; sin acceder al dispositivo. |
+| [Cuaderno de casos y práctica de entrevista](guides/case-notebook.es.md) | 15–20 min | Documenta un hallazgo ficticio y explica sus límites. |
+| [Retos de razonamiento avanzado](guides/case-challenges.es.md) | 10–15 min | Resolver evidencias contradictorias sin tocar un dispositivo. |
+| [Laboratorio reproducible de comparación sintética](experiments/synthetic-comparison/README.es.md) | 5–10 min | Comparación de registros ficticios; Python 3.12. |
+
+### Profundiza: revisión manual en tu propio dispositivo
+
+| Ruta | Tiempo | Resultado |
+| --- | --- | --- |
 | [Revisión en Windows 11](guides/windows-review.es.md) | 15–25 min | Identidad, Arranque seguro, TPM, GPU y disco declarados localmente. |
 | [Debian y Raspberry Pi](guides/linux-pi-review.es.md) | 15–25 min | Distinguir hardware físico de WSL/VM y consultar observaciones. |
 | [Paquetes y hashes](guides/package-review.es.md) | 15–20 min | Comprobar procedencia, archivo y límites; sin instalar. |
-| [Laboratorio sintético reproducible](experiments/synthetic-comparison/README.es.md) | 5–10 min | Comparación de registros ficticios; Python 3.12. |
 
 [Herramientas gratuitas y abiertas](guides/tools.es.md) · [Ficha local de revisión](guides/worksheet.es.md) · [Fuentes y atribuciones](guides/sources.es.md)
 
-**Actualización didáctica:** se añaden rutas manuales, no un colector nativo ni nuevas pruebas físicas. Las visuales con capturas oficiales identifican su procedencia y distinguen la captura del equipo propio. Los diagramas conceptuales siguen señalizados como tales.
+**Alcance didáctico:** casos prácticos, laboratorios sintéticos acotados y rutas de revisión manual, no un recolector nativo ni nuevas pruebas físicas. Las visuales con capturas oficiales identifican su procedencia y distinguen la captura del equipo propio. Los diagramas conceptuales siguen señalizados como tales.
 
 ## Visión visual
 
@@ -71,6 +82,7 @@ Los cuatro diagramas siguientes son ilustraciones conceptuales SVG del repositor
 | --- | --- |
 | Flujo conceptual y documentación bilingüe | Publicados en esta vista previa |
 | Comparación sintética pública | 22/22 pruebas unitarias offline y salida exacta de CLI verificadas en Linux; 9 resultados ficticios. [Evidencia, comandos y límites](experiments/synthetic-comparison/README.es.md) |
+| Casos prácticos y laboratorio opcional | Seis lecciones iniciales, cuatro retos avanzados y seis casos fijos de software; 18/18 pruebas unitarias en Linux. [Guía de casos](guides/practical-cases.es.md) · [laboratorio fijo](experiments/practical-cases/README.es.md). Sin medición de equipos físicos. |
 | Candidata de investigación anterior | Se registraron 129 pruebas offline y 123.500 muestras sintéticas no únicas en un ejercicio histórico. Esta publicación no reproduce esos resultados de forma independiente. |
 | Comprobaciones físicas Q01–Q10 en Windows 11, Debian y Raspberry Pi | Pendientes |
 | Autenticidad del firmware instalado, persistencia maliciosa o ausencia de compromiso | No demostradas |
@@ -91,4 +103,4 @@ No subas inventarios reales, registros, números de serie, claves ni capturas es
 - [Documentación del kernel Linux](https://docs.kernel.org/)
 - [Documentación de Raspberry Pi](https://www.raspberrypi.com/documentation/)
 
-Esta edición pública de investigación contiene documentación educativa original y una demostración acotada de comparación sintética. Aún no se le ha asignado una licencia de código abierto.
+Esta edición pública de investigación contiene documentación educativa original y demostraciones sintéticas acotadas. Aún no se le ha asignado una licencia de código abierto.

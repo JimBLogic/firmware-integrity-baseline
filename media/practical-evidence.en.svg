@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="780" viewBox="0 0 440 780" role="img" aria-labelledby="title desc" xml:lang="en">
+<title id="title">Evidence is not a verdict</title>
+<desc id="desc">An OS-reported enabled control supports a statement about its reported state; no firmware scan. A matching downloaded-file digest supports record agreement for that file; no proof of installed authenticity. Missing recovery access means readiness is not established; no changes. Record the sources, limitations and a safe next step.</desc>
+<rect width="440" height="780" rx="20" fill="#142339"/>
+<text x="20" y="31" fill="#90e5dd" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="700" text-anchor="start">FIB · FICTIONAL CASES</text>
+<text x="20" y="66" fill="#fff" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="700" text-anchor="start">Evidence is not</text>
+<text x="20" y="100" fill="#fff" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="700" text-anchor="start">a verdict</text>
+<rect x="18" y="120" width="404" height="178" rx="12" fill="#253b55" stroke="#477286" stroke-width="1.5"/>
+<text x="33" y="153" fill="#90e5dd" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="700" text-anchor="start">01</text>
+<text x="68" y="153" fill="#fff" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="700" text-anchor="start">OS report</text>
+<text x="33" y="185" fill="#edf7f7" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="500" text-anchor="start">Secure Boot: enabled</text>
+<path d="M32 201H408" stroke="#477286" stroke-width="1.5"/>
+<rect x="32" y="212" width="90" height="28" rx="14" fill="#1b494b" stroke="#90e5dd" stroke-width="1.5"/>
+<text x="77.0" y="232" fill="#90e5dd" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="700" text-anchor="middle">BOUND</text>
+<text x="33" y="264" fill="#edf7f7" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="500" text-anchor="start">Reported control state.</text>
+<text x="33" y="289" fill="#edf7f7" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="500" text-anchor="start">Not a scan of firmware.</text>
+<rect x="18" y="314" width="404" height="178" rx="12" fill="#253b55" stroke="#477286" stroke-width="1.5"/>
+<text x="33" y="347" fill="#90e5dd" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="700" text-anchor="start">02</text>
+<text x="68" y="347" fill="#fff" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="700" text-anchor="start">Downloaded package</text>
+<text x="33" y="379" fill="#edf7f7" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="500" text-anchor="start">SHA-256 matches reference</text>
+<path d="M32 395H408" stroke="#477286" stroke-width="1.5"/>
+<rect x="32" y="406" width="90" height="28" rx="14" fill="#1b494b" stroke="#90e5dd" stroke-width="1.5"/>
+<text x="77.0" y="426" fill="#90e5dd" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="700" text-anchor="middle">BOUND</text>
+<text x="33" y="458" fill="#edf7f7" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="500" text-anchor="start">File digest matches reference.</text>
+<text x="33" y="483" fill="#edf7f7" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="500" text-anchor="start">Not installed firmware.</text>
+<rect x="18" y="508" width="404" height="178" rx="12" fill="#253b55" stroke="#477286" stroke-width="1.5"/>
+<text x="33" y="541" fill="#90e5dd" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="700" text-anchor="start">03</text>
+<text x="68" y="541" fill="#fff" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="700" text-anchor="start">Recovery readiness</text>
+<text x="33" y="573" fill="#edf7f7" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="500" text-anchor="start">Recovery access unknown</text>
+<path d="M32 589H408" stroke="#477286" stroke-width="1.5"/>
+<rect x="32" y="600" width="90" height="28" rx="14" fill="#584326" stroke="#ffe0a6" stroke-width="1.5"/>
+<text x="77.0" y="620" fill="#ffe0a6" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="700" text-anchor="middle">STOP</text>
+<text x="33" y="652" fill="#ffe0a6" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="500" text-anchor="start">Resolve recovery access.</text>
+<text x="33" y="677" fill="#ffe0a6" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="500" text-anchor="start">No maintenance or changes.</text>
+<rect x="18" y="705" width="404" height="58" rx="9" fill="#1b494b" stroke="#90e5dd" stroke-width="1.5"/>
+<text x="34" y="728" fill="#fff" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="700" text-anchor="start">Record source, limits and</text>
+<text x="34" y="751" fill="#fff" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="700" text-anchor="start">a safe next step.</text>
+</svg>

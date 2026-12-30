@@ -32,3 +32,52 @@ jobs:
         run: python -B -m unittest discover -s experiments/synthetic-comparison -p "test_*.py" -v
       - name: Run the fixed synthetic demonstration
         run: python -B experiments/synthetic-comparison/compare.py
+      - name: Verify fixed practical case tests
+        run: python -B -m unittest discover -s experiments/practical-cases -p "test_*.py" -v
+      - name: Run fixed practical cases
+        run: python -B experiments/practical-cases/cases.py
+      - name: Verify documentation quality checker tests
+        run: python -B -m unittest discover -s checks -p "test_*.py" -v
+      - name: Check documentation structure and language links
+        run: python -B checks/docs_quality.py
+      - name: Test Linux launcher from a path containing spaces
+        if: runner.os == 'Linux'
+        shell: bash
+        run: |
+          set -euo pipefail
+          temp=$(mktemp -d)
+          trap 'rm -rf -- "$temp"' EXIT
+          mkdir "$temp/lab copy" "$temp/caller directory"
+          cp -a experiments/practical-cases/. "$temp/lab copy/"
+          cd "$temp/caller directory"
+          sh "$temp/lab copy/run-practical-cases.sh" > "$temp/report.json"
+          python -B -c 'import json,sys; p=json.load(open(sys.argv[1])); assert p["case_count"] == 6 and p["firmware_integrity"] == "NOT_VERIFIED"' "$temp/report.json"
+          if sh "$temp/lab copy/run-practical-cases.sh" --unexpected > "$temp/refused.json"; then exit 1; else test "$?" -eq 2; fi
+          test ! -s "$temp/refused.json"
+          test -z "$(ls -A)"
+      - name: Test Windows launcher from a path containing spaces
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $PSNativeCommandUseErrorActionPreference = $false
+          $temp = Join-Path $env:RUNNER_TEMP ("fib case " + [guid]::NewGuid().ToString())
+          $lab = Join-Path $temp 'lab copy'
+          $caller = Join-Path $temp 'caller directory'
+          New-Item -ItemType Directory -Path $lab,$caller | Out-Null
+          Copy-Item -Path 'experiments/practical-cases/*' -Destination $lab -Recurse
+          Push-Location $caller
+          try {
+            $report = & (Join-Path $lab 'Run-PracticalCases.cmd')
+            if ($LASTEXITCODE -ne 0) { throw 'Launcher failed' }
+            $decoded = ($report -join "`n") | ConvertFrom-Json
+            if ($decoded.case_count -ne 6 -or $decoded.firmware_integrity -ne 'NOT_VERIFIED') { throw 'Unexpected report' }
+            $refused = & (Join-Path $lab 'Run-PracticalCases.cmd') --unexpected
+            if ($LASTEXITCODE -ne 2 -or $refused) { throw 'Unexpected argument accepted or report emitted' }
+            if ((Get-ChildItem -Force | Measure-Object).Count -ne 0) { throw 'Caller directory unexpectedly modified' }
+          } finally {
+            Pop-Location
+            Remove-Item -LiteralPath $temp -Recurse -Force
+          }
+          Write-Host 'PASS: Windows launcher, refusal and caller-directory assertions.'
+          exit 0

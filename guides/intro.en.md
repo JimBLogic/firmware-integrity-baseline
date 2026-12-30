@@ -4,6 +4,8 @@
 
 **Three-minute read. No installation or computer expertise needed.**
 
+Want to learn by doing? [Solve fictional practical cases](practical-cases.en.md). No device access, terminal or configuration changes required.
+
 Imagine buying a second-hand car. You can look at its dashboard, check
 the model and consult its maintenance history. That helps you identify
 things worth checking. It does not mean you know every part inside the engine.
@@ -33,8 +35,7 @@ manufacturer's website and find a newer version.
 | Downloaded update file matches an official reference | You checked that downloaded file, not what is installed inside the computer. |
 | Information cannot be read | **We do not know.** It does not mean the component is damaged or safe. |
 
-The tool does not update the component, erase files, or automatically ask
-for administrative privileges.
+The published demos use fictional data only. They do not update a component, erase your files, automatically ask for administrative privileges or diagnose your hardware or software.
 
 ## When can I use it, and when should I stop?
 
@@ -67,4 +68,12 @@ If you want to explore further, [see the conceptual diagrams](../README.md#visua
 If you do not want to use a terminal, you do not need to run the lab:
 understanding these differences is already useful.
 
-[Try the fictional practice lab](../experiments/synthetic-comparison/README.md) · [Home](../README.md) · [Glossary](glossary.en.md)
+## Choose your next step
+
+- [Read practical cases without a terminal](practical-cases.en.md).
+- [Try the optional fixed-case lab](../experiments/practical-cases/README.md).
+- [Try the fictional comparison lab](../experiments/synthetic-comparison/README.md).
+
+The exercises provide no evidence about your own computer. Native physical-device checks Q01–Q10 (Windows 11, Debian and Raspberry Pi) are still pending.
+
+[Home](../README.md) · [Glossary](glossary.en.md)
