@@ -14,15 +14,15 @@ resultado.** Esta página traduce su significado, no el formato de datos.
 | Firmware | Programa interno que gobierna una pieza. |
 | Driver / controlador | Programa que permite al sistema comunicarse con una pieza. |
 | BIOS / UEFI | Firmware que ayuda a iniciar un PC compatible. |
-| Secure Boot | Arranque seguro: política que restringe qué código puede arrancar. |
-| TPM | Procesador/módulo de seguridad que protege ciertos datos y mediciones. |
+| Secure Boot | Arranque seguro: política que restringe qué código puede arrancar. [Microsoft: arranque seguro y de confianza](https://learn.microsoft.com/es-es/windows/security/trusted-boot). |
+| TPM | Procesador/módulo de seguridad que protege ciertos datos y mediciones. [Microsoft: información general sobre TPM](https://learn.microsoft.com/es-es/windows/security/hardware-security/tpm/trusted-platform-module-overview). |
 | OEM | Fabricante del equipo o pieza concreta. |
-| Hash / digest SHA-256 | Huella digital de unos bytes; comparar dos huellas no demuestra procedencia. |
+| Hash / digest SHA-256 | Huella digital de unos bytes; comparar dos huellas no demuestra procedencia. [Referencia de hashlib en Python](https://docs.python.org/es/3.12/library/hashlib.html). |
 | Firma digital | Evidencia criptográfica sobre el contenido cubierto y su firmante, si se valida de forma apropiada. |
 | Advisory | Aviso oficial de seguridad para un producto o versión. |
 | Baseline | Informe inicial para comparar observaciones posteriores. |
 | Atestación | Evaluación de evidencia autenticada frente a referencias y una política de confianza. FIB no la realiza. |
-| WSL / VM | Entorno Linux dentro de Windows o máquina virtual; no equivale a consultar el firmware físico anfitrión. |
+| WSL / VM | Entorno Linux dentro de Windows o máquina virtual; no equivale a consultar el firmware físico anfitrión. [Microsoft: comparación de versiones de WSL](https://learn.microsoft.com/es-es/windows/wsl/compare-versions). |
 | Fixture | Dato ficticio preparado para una prueba. |
 | Offline | Sin consultar servicios de red ni dispositivos reales en esta fase de pruebas. |
 | JSON | Formato de texto estructurado de los informes; conserva sus campos literales. |
@@ -91,7 +91,7 @@ si la consulta documentada lo requiere, `SPECIALIST_OR_SEPARATELY_APPROVED_OEM_A
 | `PASS_SYNTHETIC_WORKSHOP_ONLY` | Taller con datos ficticios completado. |
 | `STOP` | Detente y revisa el mensaje; no fuerces permisos ni resultados. |
 
-Son estados ilustrativos de la candidata de investigación aún no publicada; esta vista previa no contiene herramientas ejecutables.
+Son estados ilustrativos de la candidata de investigación nativa aún no publicada. La vista previa pública incluye únicamente el programa independiente de comparación sintética, no un recolector ejecutable de dispositivos.
 Un resultado que se entiende bien es más útil que una pantalla con todos
 los indicadores en verde.
 

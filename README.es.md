@@ -12,6 +12,8 @@ El firmware es difícil de evaluar con las herramientas habituales del sistema o
 
 ## Visión visual
 
+Los cuatro diagramas siguientes son ilustraciones conceptuales SVG del repositorio (versiones en inglés y español); no son capturas de fabricantes, diagramas oficiales de certificación ni evidencia de mediciones de hardware. La guía conceptual aplicable es [NIST SP 800-193](https://csrc.nist.gov/pubs/sp/800/193/final); el modelo de revisión FIB no es una certificación NIST.
+
 ![Hardware, firmware, sistema operativo y aplicaciones son capas distintas.](media/layers.es.svg)
 
 ![Ámbito de la evidencia y límites de confianza.](media/evidence.es.svg)
