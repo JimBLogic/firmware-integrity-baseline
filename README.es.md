@@ -2,13 +2,13 @@
 
 [Español](README.es.md) · [English](README.md) · [Portfolio de JimBLogic](https://jimblogic.github.io/)
 
-> **Investigación experimental · vista previa de documentación pública (29/12/2026).** Aquí no se distribuyen herramientas ejecutables, inventarios, registros privados ni imágenes de firmware. No es un detector de malware ni una atestación de integridad.
+> **Investigación experimental · demostración sintética pública (30/12/2026).** Un programa offline compara únicamente las observaciones ficticias incluidas. Aquí no se distribuye ningún recolector operativo, inventario real, registro privado ni imagen de firmware. No es un detector de malware ni una atestación de integridad.
 
 ## Por qué existe
 
 El firmware es difícil de evaluar con las herramientas habituales del sistema operativo. FIB investiga cómo documentar lo que comunica un ordenador, comparar observaciones a lo largo del tiempo y determinar cuándo consultar documentación oficial del fabricante o a un especialista. No afirma que un dispositivo esté limpio ni infectado.
 
-**Empieza aquí:** [Introducción de tres minutos](guides/intro.es.md) · [Glosario](guides/glossary.es.md).
+**Empieza aquí:** [Introducción de tres minutos](guides/intro.es.md) · [Glosario](guides/glossary.es.md) · [Prueba el laboratorio de comparación sintética](experiments/synthetic-comparison/README.es.md).
 
 ## Visión visual
 
@@ -25,6 +25,7 @@ El firmware es difícil de evaluar con las herramientas habituales del sistema o
 | Evidencia | Estado |
 | --- | --- |
 | Flujo conceptual y documentación bilingüe | Publicados en esta vista previa |
+| Comparación sintética pública | 22/22 pruebas unitarias offline y salida exacta de CLI verificadas en Linux; 9 resultados ficticios. [Evidencia, comandos y límites](experiments/synthetic-comparison/README.es.md) |
 | Candidata de investigación anterior | Se registraron 129 pruebas offline y 123.500 muestras sintéticas no únicas en un ejercicio histórico. Esta publicación no reproduce esos resultados de forma independiente. |
 | Comprobaciones físicas Q01–Q10 en Windows 11, Debian y Raspberry Pi | Pendientes |
 | Autenticidad del firmware instalado, persistencia maliciosa o ausencia de compromiso | No demostradas |
@@ -32,7 +33,7 @@ El firmware es difícil de evaluar con las herramientas habituales del sistema o
 
 ## Próximos hitos previstos
 
-1. Publicar una implementación de investigación de solo lectura, acotada y revisada de manera independiente, junto a pruebas sintéticas.
+1. Demostración pública de comparación sintética: completada. Aún no se ha publicado un recolector nativo acotado y revisado por separado.
 2. Realizar comprobaciones nativas en dispositivos autorizados Windows, Debian y Raspberry Pi. Registrar únicamente evidencia minimizada y saneada.
 3. Revisar falsos positivos, datos ausentes y limitaciones antes de afirmar capacidades operativas.
 
@@ -45,4 +46,4 @@ No subas inventarios reales, registros, números de serie, claves ni capturas es
 - [Documentación del kernel Linux](https://docs.kernel.org/)
 - [Documentación de Raspberry Pi](https://www.raspberrypi.com/documentation/)
 
-Esta vista previa pública es una edición de documentación independiente y seleccionada. Aún no se le ha asignado una licencia de código abierto.
+Esta edición pública de investigación contiene documentación educativa original y una demostración acotada de comparación sintética. Aún no se le ha asignado una licencia de código abierto.
