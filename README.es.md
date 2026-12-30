@@ -1,6 +1,11 @@
 # Firmware Integrity Baseline (FIB)
 
-![Firmware Integrity Baseline — portada del proyecto](media/banner.es.svg)
+<picture>
+  <source media="(max-width: 979px)" srcset="media/banner.compact.es.svg">
+  <img src="media/banner.es.svg" alt="Firmware Integrity Baseline — portada del proyecto">
+</picture>
+
+[Ver ilustración a tamaño completo](media/banner.es.svg)
 
 [Español](README.es.md) · [English](README.md) · [Portfolio de JimBLogic](https://jimblogic.github.io/)
 
@@ -28,15 +33,37 @@ El firmware es difícil de evaluar con las herramientas habituales del sistema o
 
 ## Visión visual
 
+En pantallas pequeñas, los diagramas verticales simplificados utilizan textos más grandes. El enlace bajo cada diagrama conserva todos los detalles de la versión de escritorio.
+
 Los cuatro diagramas siguientes son ilustraciones conceptuales SVG del repositorio (versiones en inglés y español); no son capturas de fabricantes, diagramas oficiales de certificación ni evidencia de mediciones de hardware. La guía conceptual aplicable es [NIST SP 800-193](https://csrc.nist.gov/pubs/sp/800/193/final); el modelo de revisión FIB no es una certificación NIST.
 
-![Hardware, firmware, sistema operativo y aplicaciones son capas distintas.](media/layers.es.svg)
+<picture>
+  <source media="(max-width: 979px)" srcset="media/layers.compact.es.svg">
+  <img src="media/layers.es.svg" alt="Hardware, firmware, sistema operativo y aplicaciones son capas distintas.">
+</picture>
 
-![Ámbito de la evidencia y límites de confianza.](media/evidence.es.svg)
+[Ver ilustración a tamaño completo](media/layers.es.svg)
 
-![Revisión de solo lectura: observación, comparación y decisión siguiente.](media/workflow.es.svg)
+<picture>
+  <source media="(max-width: 979px)" srcset="media/evidence.compact.es.svg">
+  <img src="media/evidence.es.svg" alt="Ámbito de la evidencia y límites de confianza.">
+</picture>
 
-![Las observaciones comparables no demuestran integridad física.](media/comparison.es.svg)
+[Ver ilustración a tamaño completo](media/evidence.es.svg)
+
+<picture>
+  <source media="(max-width: 979px)" srcset="media/workflow.compact.es.svg">
+  <img src="media/workflow.es.svg" alt="Revisión de solo lectura: observación, comparación y decisión siguiente.">
+</picture>
+
+[Ver ilustración a tamaño completo](media/workflow.es.svg)
+
+<picture>
+  <source media="(max-width: 979px)" srcset="media/comparison.compact.es.svg">
+  <img src="media/comparison.es.svg" alt="Las observaciones comparables no demuestran integridad física.">
+</picture>
+
+[Ver ilustración a tamaño completo](media/comparison.es.svg)
 
 ## Qué está demostrado y qué no
 
