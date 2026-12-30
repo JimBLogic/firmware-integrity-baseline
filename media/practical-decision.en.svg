@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="650" viewBox="0 0 440 650" role="img" aria-labelledby="title desc" xml:lang="en">
+<title id="title">Can I compare these observations?</title>
+<desc id="desc">Start with two fictional observations. First check context: a different device, component, scope or method is incomparable, even if a value is missing. In the same context, keep a missing or unknown value unknown. Comparable and known values: equal means agreement only, changed means review context. None of these results verifies installed firmware or establishes compromise.</desc>
+<rect width="440" height="650" rx="20" fill="#142339"/>
+<text x="20" y="31" fill="#90e5dd" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="700" text-anchor="start">FIB · FICTIONAL CASES</text>
+<text x="20" y="66" fill="#fff" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="700" text-anchor="start">Can I compare</text>
+<text x="20" y="100" fill="#fff" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="700" text-anchor="start">these observations?</text>
+<rect x="18" y="124" width="404" height="120" rx="12" fill="#253b55" stroke="#477286" stroke-width="1.5"/>
+<circle cx="40" cy="152" r="14" fill="#1b494b" stroke="#90e5dd"/>
+<text x="40" y="158" fill="#90e5dd" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="700" text-anchor="middle">1</text>
+<text x="62" y="159" fill="#fff" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" text-anchor="start">Same evidence context?</text>
+<text x="33" y="196" fill="#ffe0a6" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="500" text-anchor="start">Different device, component,</text>
+<text x="33" y="222" fill="#ffe0a6" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="500" text-anchor="start">scope or method: incomparable.</text>
+<path d="M220 249v17m-6 -6 6 6 6 -6" fill="none" stroke="#90e5dd" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="232" y="246" width="56" height="28" rx="14" fill="#1b494b" stroke="#90e5dd" stroke-width="1.5"/>
+<text x="260.0" y="266" fill="#90e5dd" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="700" text-anchor="middle">YES</text>
+<rect x="18" y="276" width="404" height="120" rx="12" fill="#253b55" stroke="#477286" stroke-width="1.5"/>
+<circle cx="40" cy="304" r="14" fill="#1b494b" stroke="#90e5dd"/>
+<text x="40" y="310" fill="#90e5dd" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="700" text-anchor="middle">2</text>
+<text x="62" y="311" fill="#fff" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" text-anchor="start">Both values recorded?</text>
+<text x="33" y="348" fill="#ffe0a6" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="500" text-anchor="start">No or unknown:</text>
+<text x="33" y="374" fill="#ffe0a6" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="500" text-anchor="start">Preserve missing evidence.</text>
+<path d="M220 401v17m-6 -6 6 6 6 -6" fill="none" stroke="#90e5dd" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="232" y="398" width="56" height="28" rx="14" fill="#1b494b" stroke="#90e5dd" stroke-width="1.5"/>
+<text x="260.0" y="418" fill="#90e5dd" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="700" text-anchor="middle">YES</text>
+<rect x="18" y="428" width="404" height="120" rx="12" fill="#253b55" stroke="#477286" stroke-width="1.5"/>
+<circle cx="40" cy="456" r="14" fill="#1b494b" stroke="#90e5dd"/>
+<text x="40" y="462" fill="#90e5dd" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="700" text-anchor="middle">3</text>
+<text x="62" y="463" fill="#fff" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" text-anchor="start">Compare known values</text>
+<text x="33" y="500" fill="#edf7f7" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="500" text-anchor="start">Equal: recorded agreement only.</text>
+<text x="33" y="526" fill="#edf7f7" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="500" text-anchor="start">Changed: review the context.</text>
+<rect x="18" y="580" width="404" height="53" rx="9" fill="#392c2b" stroke="#d8a09d" stroke-width="1.5"/>
+<text x="34" y="602" fill="#ffe0a6" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="700" text-anchor="start">No result proves firmware</text>
+<text x="34" y="626" fill="#ffe0a6" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="700" text-anchor="start">integrity or compromise.</text>
+</svg>

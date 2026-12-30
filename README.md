@@ -9,27 +9,38 @@
 
 [English](README.md) · [Español](README.es.md) · [JimBLogic portfolio](https://jimblogic.github.io/)
 
-> **Experimental research · public synthetic demo (2026-12-30).** An offline program compares only its bundled fictional observations. No executable device collector, real inventories, private records, or firmware images are distributed here. This is not a malware detector or an integrity attestation.
+> **Experimental research · public synthetic demo (2026-12-30).** The offline demos use only their bundled fictional observations. No executable device collector, real inventories, private records, or firmware images are distributed here. This is not a malware detector or an integrity attestation.
 
 ## Why this exists
 
 Firmware is difficult to assess with ordinary operating-system tools. FIB explores how to document what a computer reports, compare observations over time and determine when to consult official manufacturer documentation or a specialist. It does not claim that a device is safe or infected.
 
-**Start here:** [Three-minute introduction](guides/intro.en.md) · [Glossary](guides/glossary.en.md) · [Try the synthetic comparison lab](experiments/synthetic-comparison/README.md).
+**Start here:** [Practical cases you can solve without a terminal](guides/practical-cases.en.md) · [Three-minute introduction](guides/intro.en.md) · [Glossary](guides/glossary.en.md).
+
+Learn to distinguish what you observed, what you verified and what you still do not know. The practical cases require no access to a device, installation, or configuration changes. They diagnose neither hardware nor software.
 
 ## Choose your path
 
 | Path | Time | Outcome |
 | --- | --- | --- |
+| [Practical cases for everyone](guides/practical-cases.en.md) | At your pace | Decide what the fictional evidence can and cannot tell you. |
 | [Introduction for everyone](guides/intro.en.md) | 3 min | Distinguish firmware, software and uncertainty. |
+| [Optional fixed-case lab](experiments/practical-cases/README.md) | At your pace | Evaluate only the bundled fictional cases; no device access. |
+| [Case notebook and interview practice](guides/case-notebook.en.md) | 15–20 min | Document a fictional finding and explain its limits. |
+| [Advanced reasoning challenges](guides/case-challenges.en.md) | 10–15 min | Resolve conflicting evidence, without changing a device. |
+| [Reproducible synthetic comparison lab](experiments/synthetic-comparison/README.md) | 5–10 min | Compare fictional records; Python 3.12. |
+
+### Go deeper: manual review on your own device
+
+| Path | Time | Outcome |
+| --- | --- | --- |
 | [Review Windows 11](guides/windows-review.en.md) | 15–25 min | Local reported identity, Secure Boot, TPM, GPU and disk. |
 | [Debian and Raspberry Pi](guides/linux-pi-review.en.md) | 15–25 min | Distinguish physical hardware from WSL/VM and review observations. |
 | [Packages and digests](guides/package-review.en.md) | 15–20 min | Check provenance, file and limits; no installation. |
-| [Reproducible synthetic lab](experiments/synthetic-comparison/README.md) | 5–10 min | Compare fictional records; Python 3.12. |
 
 [Free and open-source tools](guides/tools.en.md) · [Local worksheet](guides/worksheet.en.md) · [Sources and attribution](guides/sources.en.md)
 
-**Educational update:** new manual review paths, not a native collector or new physical evidence. Official reference screenshot visuals identify their provenance and distinguish them from the reader's actual device. Conceptual diagrams remain labeled as such.
+**Educational scope:** practical cases, fixed synthetic labs and manual review paths, not a native collector or new physical evidence. Official reference screenshot visuals identify their provenance and distinguish them from the reader's actual device. Conceptual diagrams remain labeled as such.
 
 ## Visual overview
 
@@ -71,6 +82,7 @@ The four diagrams below are repository-local, conceptual SVG illustrations (Engl
 | --- | --- |
 | Conceptual workflow and bilingual documentation | Published in this preview |
 | Public synthetic comparison | 22/22 offline unit tests and exact CLI report verified on Linux; 9 fictional results. [Evidence, commands and limits](experiments/synthetic-comparison/README.md) |
+| Practical cases and optional lab | Six beginner lessons, four advanced challenges; six fixed software cases, 18/18 Linux unit tests. [Case guide](guides/practical-cases.en.md) · [fixed-case lab](experiments/practical-cases/README.md). No measurement of a physical device. |
 | Earlier research candidate | 129 offline tests reported; 123,500 non-unique synthetic samples in a historical synthetic exercise. This publication does not independently reproduce those results. |
 | Windows 11 / Debian / Raspberry Pi physical-device checks Q01–Q10 | Pending |
 | Installed firmware authenticity, malicious persistence or absence of compromise | Not established |
@@ -91,4 +103,4 @@ Do not upload real inventories, logs, serial numbers, keys, or device-specific s
 - [Linux kernel documentation](https://docs.kernel.org/)
 - [Raspberry Pi documentation](https://www.raspberrypi.com/documentation/)
 
-This public research release contains original educational documentation and a bounded synthetic comparison demo. No open-source license has been assigned yet.
+This public research release contains original educational documentation and bounded synthetic demos. No open-source license has been assigned yet.

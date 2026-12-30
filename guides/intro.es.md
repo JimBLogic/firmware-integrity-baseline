@@ -4,6 +4,8 @@
 
 **Lectura de tres minutos. No necesitas instalar nada ni entender informática.**
 
+¿Prefieres aprender haciendo? [Resuelve casos prácticos ficticios](practical-cases.es.md). No necesitas acceder a ningún dispositivo, utilizar la terminal ni cambiar la configuración.
+
 Imagina que compras un coche de segunda mano. Puedes mirar el cuadro de mandos,
 comprobar su modelo y consultar su historial de revisiones. Eso te ayuda a
 detectar cosas que conviene comprobar. Pero no demuestra que conozcas cada
@@ -34,8 +36,7 @@ Consultas al fabricante y encuentras una versión más reciente.
 | Archivo de actualización que coincide con la referencia oficial | Has comprobado ese archivo descargado; no lo que está instalado dentro del ordenador. |
 | Dato que no puedes leer | **No sabemos.** No significa que la pieza esté dañada ni que esté bien. |
 
-La herramienta no actualiza la pieza, no borra archivos y no te pide un
-permiso de administrador automáticamente.
+Las demostraciones publicadas solo utilizan datos ficticios. No actualizan ninguna pieza, no borran tus archivos, no te piden permisos de administrador automáticamente ni diagnostican tu hardware o software.
 
 ## ¿Cuándo puedo usarlo y cuándo debo parar?
 
@@ -68,4 +69,12 @@ Si te apetece seguir, [mira los diagramas conceptuales](../README.es.md#visión-
 quieres utilizar la terminal, no necesitas hacer el laboratorio: entender
 estas diferencias ya es útil.
 
-[Prueba el laboratorio ficticio](../experiments/synthetic-comparison/README.es.md) · [Inicio](../README.es.md) · [Glosario](glossary.es.md)
+## Elige el siguiente paso
+
+- [Lee los casos prácticos sin terminal](practical-cases.es.md).
+- [Prueba el laboratorio opcional de casos fijos](../experiments/practical-cases/README.es.md).
+- [Prueba el laboratorio de comparación ficticia](../experiments/synthetic-comparison/README.es.md).
+
+Los ejercicios no aportan evidencia sobre tu propio ordenador. Siguen pendientes las comprobaciones Q01–Q10 en dispositivos físicos con Windows 11, Debian y Raspberry Pi.
+
+[Inicio](../README.es.md) · [Glosario](glossary.es.md)

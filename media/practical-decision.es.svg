@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="650" viewBox="0 0 440 650" role="img" aria-labelledby="title desc" xml:lang="es">
+<title id="title">¿Puedo comparar estas observaciones?</title>
+<desc id="desc">Comienza con dos observaciones ficticias. Primero revisa el contexto: un dispositivo, componente, alcance o método distinto no es comparable, aunque falte un valor. En el mismo contexto, conserva la incertidumbre de un valor ausente o desconocido. Valores conocidos y comparables: igual significa coincidencia solamente; distinto exige revisar el contexto. Ningún resultado verifica el firmware instalado ni demuestra una infección.</desc>
+<rect width="440" height="650" rx="20" fill="#142339"/>
+<text x="20" y="31" fill="#90e5dd" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="700" text-anchor="start">FIB · CASOS FICTICIOS</text>
+<text x="20" y="66" fill="#fff" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="700" text-anchor="start">¿Puedo comparar</text>
+<text x="20" y="100" fill="#fff" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="700" text-anchor="start">estas observaciones?</text>
+<rect x="18" y="124" width="404" height="120" rx="12" fill="#253b55" stroke="#477286" stroke-width="1.5"/>
+<circle cx="40" cy="152" r="14" fill="#1b494b" stroke="#90e5dd"/>
+<text x="40" y="158" fill="#90e5dd" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="700" text-anchor="middle">1</text>
+<text x="62" y="159" fill="#fff" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" text-anchor="start">¿Mismo contexto?</text>
+<text x="33" y="196" fill="#ffe0a6" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="500" text-anchor="start">Dispositivo, componente, alcance</text>
+<text x="33" y="222" fill="#ffe0a6" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="500" text-anchor="start">o método distinto: no comparable.</text>
+<path d="M220 249v17m-6 -6 6 6 6 -6" fill="none" stroke="#90e5dd" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="232" y="246" width="56" height="28" rx="14" fill="#1b494b" stroke="#90e5dd" stroke-width="1.5"/>
+<text x="260.0" y="266" fill="#90e5dd" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="700" text-anchor="middle">SÍ</text>
+<rect x="18" y="276" width="404" height="120" rx="12" fill="#253b55" stroke="#477286" stroke-width="1.5"/>
+<circle cx="40" cy="304" r="14" fill="#1b494b" stroke="#90e5dd"/>
+<text x="40" y="310" fill="#90e5dd" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="700" text-anchor="middle">2</text>
+<text x="62" y="311" fill="#fff" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" text-anchor="start">¿Ambos valores registrados?</text>
+<text x="33" y="348" fill="#ffe0a6" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="500" text-anchor="start">No o desconocido:</text>
+<text x="33" y="374" fill="#ffe0a6" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="500" text-anchor="start">Conserva la incertidumbre.</text>
+<path d="M220 401v17m-6 -6 6 6 6 -6" fill="none" stroke="#90e5dd" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="232" y="398" width="56" height="28" rx="14" fill="#1b494b" stroke="#90e5dd" stroke-width="1.5"/>
+<text x="260.0" y="418" fill="#90e5dd" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="700" text-anchor="middle">SÍ</text>
+<rect x="18" y="428" width="404" height="120" rx="12" fill="#253b55" stroke="#477286" stroke-width="1.5"/>
+<circle cx="40" cy="456" r="14" fill="#1b494b" stroke="#90e5dd"/>
+<text x="40" y="462" fill="#90e5dd" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="700" text-anchor="middle">3</text>
+<text x="62" y="463" fill="#fff" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" text-anchor="start">Compara valores conocidos</text>
+<text x="33" y="500" fill="#edf7f7" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="500" text-anchor="start">Igual: coinciden los registros.</text>
+<text x="33" y="526" fill="#edf7f7" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="500" text-anchor="start">Distinto: revisa el contexto.</text>
+<rect x="18" y="580" width="404" height="53" rx="9" fill="#392c2b" stroke="#d8a09d" stroke-width="1.5"/>
+<text x="34" y="602" fill="#ffe0a6" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="700" text-anchor="start">No prueban la integridad</text>
+<text x="34" y="626" fill="#ffe0a6" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="700" text-anchor="start">del firmware ni una infección.</text>
+</svg>
