@@ -90,7 +90,7 @@ Locally verified on Linux x86_64 with Python 3.12.16: **18/18** [regression test
 - Exact canonical structured JSON SHA-256 (sorted keys, compact separators, ASCII encoding, no trailing newline):  
   `4519873052617550d7e1759278a46dd118166ab41b3beef6abb504ae45068ae2`
 
-The digest is checked by the unit tests, avoiding dependence on console indentation or line endings. This test evidence does not establish a general sandbox, absence of side effects on arbitrary systems, or physical Windows, Debian or Raspberry Pi validation. See [CI checks](https://github.com/JimBLogic/firmware-integrity-baseline/actions) for hosted-runner evidence and the [main project status](../../README.md#what-is-and-is-not-demonstrated) for physical milestones.
+The digest is checked by the unit tests, avoiding dependence on console indentation or line endings. This test evidence does not establish a general sandbox, absence of side effects on arbitrary systems, or physical Windows, Debian or Raspberry Pi validation. See the [dated verification record](../../guides/practical-validation.en.md) and [CI checks](https://github.com/JimBLogic/firmware-integrity-baseline/actions) for hosted-runner evidence and the [main project status](../../README.md#what-is-and-is-not-demonstrated) for physical milestones.
 
 ## Next step
 

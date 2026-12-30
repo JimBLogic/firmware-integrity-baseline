@@ -16,7 +16,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [ubuntu-24.04, windows-latest]
+        os: [ubuntu-24.04, ubuntu-24.04-arm, windows-latest]
     env:
       PYTHONDONTWRITEBYTECODE: '1'
     steps:
@@ -28,6 +28,8 @@ jobs:
         uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97
         with:
           python-version: '3.12'
+      - name: Record synthetic test runtime
+        run: python -B -c "import platform,sys; print(platform.system(),platform.machine(),sys.version.split()[0])"
       - name: Verify unit tests
         run: python -B -m unittest discover -s experiments/synthetic-comparison -p "test_*.py" -v
       - name: Run the fixed synthetic demonstration
@@ -36,7 +38,7 @@ jobs:
         run: python -B -m unittest discover -s experiments/practical-cases -p "test_*.py" -v
       - name: Run fixed practical cases
         run: python -B experiments/practical-cases/cases.py
-      - name: Verify documentation quality checker tests
+      - name: Verify documentation and launcher regressions
         run: python -B -m unittest discover -s checks -p "test_*.py" -v
       - name: Check documentation structure and language links
         run: python -B checks/docs_quality.py
@@ -73,7 +75,7 @@ jobs:
             $decoded = ($report -join "`n") | ConvertFrom-Json
             if ($decoded.case_count -ne 6 -or $decoded.firmware_integrity -ne 'NOT_VERIFIED') { throw 'Unexpected report' }
             $refused = & (Join-Path $lab 'Run-PracticalCases.cmd') --unexpected
-            if ($LASTEXITCODE -ne 2 -or $refused) { throw 'Unexpected argument accepted or report emitted' }
+            if ($LASTEXITCODE -ne 2 -or $null -ne $refused) { throw 'Unexpected argument accepted or report emitted' }
             if ((Get-ChildItem -Force | Measure-Object).Count -ne 0) { throw 'Caller directory unexpectedly modified' }
           } finally {
             Pop-Location
