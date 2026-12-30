@@ -4,7 +4,12 @@
 
 **Tiempo:** 15–20 minutos. Revisión de solo lectura de identidad, aviso, archivo descargado y metadatos disponibles de verificación. Sin instalación, flasheo, ejecución ni lectura física de chips internos.
 
-![Paquete descargado frente a firmware instalado](../media/package-boundary.es.svg)
+<picture>
+  <source media="(max-width: 979px)" srcset="../media/package-boundary.compact.es.svg">
+  <img src="../media/package-boundary.es.svg" alt="Paquete descargado frente a firmware instalado">
+</picture>
+
+[Ver ilustración a tamaño completo](../media/package-boundary.es.svg)
 
 ## 1. Identifica antes el dispositivo exacto
 
@@ -42,7 +47,12 @@ Un atacante que pueda cambiar el archivo y el hash de referencia puede vencer la
 
 ## 3. Condiciones de recuperación (no es un procedimiento de actualización)
 
-![Árbol de decisión: sin alteraciones automáticas del firmware](../media/recovery.es.svg)
+<picture>
+  <source media="(max-width: 979px)" srcset="../media/recovery.compact.es.svg">
+  <img src="../media/recovery.es.svg" alt="Árbol de decisión: sin alteraciones automáticas del firmware">
+</picture>
+
+[Ver ilustración a tamaño completo](../media/recovery.es.svg)
 
 - ¿Hay un motivo comprobado para actualizar, un procedimiento oficial específico del modelo y soporte aplicable?
 - ¿Están los archivos importantes copiados, el acceso de recuperación confirmado y se conocen las opciones de recuperación/reversión del dispositivo? La reversión de firmware puede estar restringida o no existir.

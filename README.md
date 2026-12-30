@@ -1,6 +1,11 @@
 # Firmware Integrity Baseline (FIB)
 
-![Firmware Integrity Baseline — project banner](media/banner.en.svg)
+<picture>
+  <source media="(max-width: 979px)" srcset="media/banner.compact.en.svg">
+  <img src="media/banner.en.svg" alt="Firmware Integrity Baseline — project banner">
+</picture>
+
+[Open full-size illustration](media/banner.en.svg)
 
 [English](README.md) · [Español](README.es.md) · [JimBLogic portfolio](https://jimblogic.github.io/)
 
@@ -28,15 +33,37 @@ Firmware is difficult to assess with ordinary operating-system tools. FIB explor
 
 ## Visual overview
 
+On small screens, simplified vertical diagrams use larger labels. The full-size link under each diagram preserves all desktop details.
+
 The four diagrams below are repository-local, conceptual SVG illustrations (English and Spanish variants); they are not vendor screenshots, official certification diagrams, or measured hardware evidence. The applicable conceptual guidance is [NIST SP 800-193](https://csrc.nist.gov/pubs/sp/800/193/final); FIB's review model is not a NIST certification.
 
-![Hardware, firmware, operating system and applications are distinct layers.](media/layers.en.svg)
+<picture>
+  <source media="(max-width: 979px)" srcset="media/layers.compact.en.svg">
+  <img src="media/layers.en.svg" alt="Hardware, firmware, operating system and applications are distinct layers.">
+</picture>
 
-![Evidence scope and trust boundaries.](media/evidence.en.svg)
+[Open full-size illustration](media/layers.en.svg)
 
-![Read-only evidence review: observation, comparison and next decision.](media/workflow.en.svg)
+<picture>
+  <source media="(max-width: 979px)" srcset="media/evidence.compact.en.svg">
+  <img src="media/evidence.en.svg" alt="Evidence scope and trust boundaries.">
+</picture>
 
-![Comparable observations over time do not prove physical integrity.](media/comparison.en.svg)
+[Open full-size illustration](media/evidence.en.svg)
+
+<picture>
+  <source media="(max-width: 979px)" srcset="media/workflow.compact.en.svg">
+  <img src="media/workflow.en.svg" alt="Read-only evidence review: observation, comparison and next decision.">
+</picture>
+
+[Open full-size illustration](media/workflow.en.svg)
+
+<picture>
+  <source media="(max-width: 979px)" srcset="media/comparison.compact.en.svg">
+  <img src="media/comparison.en.svg" alt="Comparable observations over time do not prove physical integrity.">
+</picture>
+
+[Open full-size illustration](media/comparison.en.svg)
 
 ## What is and is not demonstrated
 

@@ -14,11 +14,16 @@ If two fields conflict, record both sources and do not guess the physical board 
 
 ## 2. TPM and Secure Boot
 
-![Actual Device security window with external callouts](../media/device-security.en.svg)
+<picture>
+  <source media="(max-width: 979px)" srcset="../media/device-security.compact.en.svg">
+  <img src="../media/device-security.en.svg" alt="Actual Device security window with external callouts">
+</picture>
+
+[Open full-size illustration](../media/device-security.en.svg)
 
 *Complete official Microsoft reference, unmodified; callouts are outside the original image. Example states are not your PC's status. Used with permission from Microsoft. [Source and instructions](https://support.microsoft.com/en-us/windows/security/windows-security/device-security-in-the-windows-security-app) · [Original screenshot](https://support.microsoft.com/en-us/windows/media/device-security.png).*
 
-Start → Windows Security → Device security. Review Secure Boot, Security processor and core isolation, where available. To inspect the TPM separately, search Start for **tpm.msc**; note the reported readiness/specification if visible. Do not select Clear TPM, change keys, or change firmware settings.
+Start → Windows Security → Device security. The numbered callouts are **1. Core isolation**, **2. Security processor (TPM)** and **3. Secure Boot**. Review Secure Boot, Security processor and core isolation, where available. To inspect the TPM separately, search Start for **tpm.msc**; note the reported readiness/specification if visible. Do not select Clear TPM, change keys, or change firmware settings.
 
 A TPM being ready or Secure Boot being on is a reported configuration fact, not a clean-firmware certificate. A disabled or unsupported value is not a diagnosis of infection. [Windows Device Security](https://learn.microsoft.com/en-us/windows/security/threat-protection/device-guard/memory-integrity) · [Windows Secure Boot and Trusted Boot](https://learn.microsoft.com/en-us/windows/security/trusted-boot) · [How Windows uses the TPM](https://learn.microsoft.com/en-us/windows/security/information-protection/tpm/how-windows-uses-the-tpm).
 
@@ -26,7 +31,12 @@ A TPM being ready or Secure Boot being on is a reported configuration fact, not 
 
 Open Device Manager → Display adapters → relevant adapter → Properties → Driver. Write down only the driver version and model. A graphics driver is not the GPU board's VBIOS. For storage, Disk drives → relevant drive shows its identity; Windows may expose disk firmware revision separately.
 
-![Component inventory: different version types](../media/component-map.en.svg)
+<picture>
+  <source media="(max-width: 979px)" srcset="../media/component-map.compact.en.svg">
+  <img src="../media/component-map.en.svg" alt="Component inventory: different version types">
+</picture>
+
+[Open full-size illustration](../media/component-map.en.svg)
 
 For a desktop GPU, check the exact card manufacturer and model/revision; a board partner's device may differ from a reference design. If your vendor tool shows VBIOS, keep that as a separate field. Do not download or install a VBIOS just because a GPU chip name matches. [Win32_VideoController](https://learn.microsoft.com/en-us/windows/win32/cimwin32prov/win32-videocontroller) · [Win32_DiskDrive](https://learn.microsoft.com/en-us/windows/win32/cimwin32prov/win32-diskdrive).
 

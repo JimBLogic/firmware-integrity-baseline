@@ -6,7 +6,12 @@
 
 ## 1. Is this physical Linux?
 
-![Physical Linux, WSL and containers](../media/scope.en.svg)
+<picture>
+  <source media="(max-width: 979px)" srcset="../media/scope.compact.en.svg">
+  <img src="../media/scope.en.svg" alt="Physical Linux, WSL and containers">
+</picture>
+
+[Open full-size illustration](../media/scope.en.svg)
 
 Before opening a shell, know whether you are on a native Linux installation, a VM, WSL or a container. If available, use:
 
@@ -65,7 +70,12 @@ Do not enroll/remove keys or modify EFI variables. The absence of an EFI interfa
 
 ## 4. fwupd / LVFS (optional, local status only)
 
-![fwupd device review and limits](../media/linux-tools.en.svg)
+<picture>
+  <source media="(max-width: 979px)" srcset="../media/linux-tools.compact.en.svg">
+  <img src="../media/linux-tools.en.svg" alt="fwupd device review and limits">
+</picture>
+
+[Open full-size illustration](../media/linux-tools.en.svg)
 
 Check `command -v fwupdmgr`. If it is installed, optionally view device information locally:
 

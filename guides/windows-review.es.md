@@ -14,11 +14,16 @@ Si dos campos discrepan, registra ambas fuentes y no adivines la revisión físi
 
 ## 2. TPM y Arranque seguro
 
-![Captura real de Seguridad del dispositivo; indicaciones externas](../media/device-security.es.svg)
+<picture>
+  <source media="(max-width: 979px)" srcset="../media/device-security.compact.es.svg">
+  <img src="../media/device-security.es.svg" alt="Captura real de Seguridad del dispositivo; indicaciones externas">
+</picture>
+
+[Ver ilustración a tamaño completo](../media/device-security.es.svg)
 
 *Captura oficial íntegra de Microsoft, sin modificar; las flechas están fuera del área original. Los estados de ejemplo no corresponden a tu equipo. Used with permission from Microsoft. [Fuente e instrucciones](https://support.microsoft.com/es-es/windows/security/windows-security/device-security-in-the-windows-security-app) · [Original sin anotaciones](https://support.microsoft.com/es-es/windows/media/device-security.png).*
 
-Inicio → Seguridad de Windows → Seguridad del dispositivo. Revisa Arranque seguro, Procesador de seguridad y Aislamiento del núcleo, si aparecen. Para consultar el TPM, busca **tpm.msc** en Inicio; anota la preparación y especificación declaradas si se muestran. No elijas Borrar TPM ni cambies claves o ajustes de firmware.
+Inicio → Seguridad de Windows → Seguridad del dispositivo. Las indicaciones numeradas corresponden a **1. Aislamiento del núcleo**, **2. Procesador de seguridad (TPM)** y **3. Arranque seguro**. Revisa Arranque seguro, Procesador de seguridad y Aislamiento del núcleo, si aparecen. Para consultar el TPM, busca **tpm.msc** en Inicio; anota la preparación y especificación declaradas si se muestran. No elijas Borrar TPM ni cambies claves o ajustes de firmware.
 
 Que el TPM esté preparado o el Arranque seguro activo es un dato de configuración declarado, no una certificación de firmware limpio. Un estado desactivado o no compatible no diagnostica una infección. [Seguridad del dispositivo en Windows (EN)](https://learn.microsoft.com/en-us/windows/security/threat-protection/device-guard/memory-integrity) · [Arranque seguro de Windows (EN)](https://learn.microsoft.com/en-us/windows/security/trusted-boot) · [Uso del TPM en Windows (EN)](https://learn.microsoft.com/en-us/windows/security/information-protection/tpm/how-windows-uses-the-tpm).
 
@@ -26,7 +31,12 @@ Que el TPM esté preparado o el Arranque seguro activo es un dato de configuraci
 
 Abre Administrador de dispositivos → Adaptadores de pantalla → adaptador correspondiente → Propiedades → Controlador. Anota solo modelo y versión del controlador. El controlador gráfico no es la VBIOS de la tarjeta. En almacenamiento, Unidades de disco → unidad correspondiente permite consultar su identidad; Windows puede exponer por separado la revisión de firmware.
 
-![Inventario de componentes: tipos de versión diferentes](../media/component-map.es.svg)
+<picture>
+  <source media="(max-width: 979px)" srcset="../media/component-map.compact.es.svg">
+  <img src="../media/component-map.es.svg" alt="Inventario de componentes: tipos de versión diferentes">
+</picture>
+
+[Ver ilustración a tamaño completo](../media/component-map.es.svg)
 
 Si tienes una GPU de sobremesa, comprueba el fabricante exacto de la tarjeta, modelo y revisión; una tarjeta de un ensamblador puede diferir del diseño de referencia. Si la herramienta oficial muestra VBIOS, consérvala como campo separado. No descargues ni instales una VBIOS por coincidir el nombre del chip. [Win32_VideoController](https://learn.microsoft.com/es-es/windows/win32/cimwin32prov/win32-videocontroller) · [Win32_DiskDrive](https://learn.microsoft.com/es-es/windows/desktop/CIMWin32Prov/win32-diskdrive).
 

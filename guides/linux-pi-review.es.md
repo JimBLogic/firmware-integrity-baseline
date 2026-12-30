@@ -6,7 +6,12 @@
 
 ## 1. ¿Es Linux físico?
 
-![Linux físico, WSL y contenedores](../media/scope.es.svg)
+<picture>
+  <source media="(max-width: 979px)" srcset="../media/scope.compact.es.svg">
+  <img src="../media/scope.es.svg" alt="Linux físico, WSL y contenedores">
+</picture>
+
+[Ver ilustración a tamaño completo](../media/scope.es.svg)
 
 Antes de abrir la terminal, identifica si estás en Linux nativo, una máquina virtual, WSL o un contenedor. Si están disponibles, utiliza:
 
@@ -65,7 +70,12 @@ No inscribas ni quites claves ni modifiques variables EFI. Que falte la interfaz
 
 ## 4. fwupd / LVFS (opcional, estado local)
 
-![Revisión de dispositivos fwupd y sus límites](../media/linux-tools.es.svg)
+<picture>
+  <source media="(max-width: 979px)" srcset="../media/linux-tools.compact.es.svg">
+  <img src="../media/linux-tools.es.svg" alt="Revisión de dispositivos fwupd y sus límites">
+</picture>
+
+[Ver ilustración a tamaño completo](../media/linux-tools.es.svg)
 
 Comprueba `command -v fwupdmgr`. Si está instalado, puedes consultar información de dispositivos en privado:
 

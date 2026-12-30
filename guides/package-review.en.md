@@ -4,7 +4,12 @@
 
 **Time:** 15–20 minutes. Read-only review of the target identity, advisory, downloaded file and available verification metadata. No installation, flashing, execution or physical reading of internal chips.
 
-![Downloaded package versus installed firmware](../media/package-boundary.en.svg)
+<picture>
+  <source media="(max-width: 979px)" srcset="../media/package-boundary.compact.en.svg">
+  <img src="../media/package-boundary.en.svg" alt="Downloaded package versus installed firmware">
+</picture>
+
+[Open full-size illustration](../media/package-boundary.en.svg)
 
 ## 1. Match the exact device first
 
@@ -42,7 +47,12 @@ An attacker who can replace both file and checksum can defeat a same-source hash
 
 ## 3. Recovery gate (not an update procedure)
 
-![Decision path: no automatic firmware changes](../media/recovery.en.svg)
+<picture>
+  <source media="(max-width: 979px)" srcset="../media/recovery.compact.en.svg">
+  <img src="../media/recovery.en.svg" alt="Decision path: no automatic firmware changes">
+</picture>
+
+[Open full-size illustration](../media/recovery.en.svg)
 
 - Is there a verified reason to update, a model-specific official procedure and applicable support?
 - Are important files backed up, recovery access confirmed and device-specific rollback/recovery options understood? Firmware rollback may be restricted or unavailable.
