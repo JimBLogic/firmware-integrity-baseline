@@ -14,15 +14,15 @@ their meaning; it does not change the data format.
 | Firmware | Internal software controlling a component. |
 | Driver | Software that lets the operating system communicate with a component. |
 | BIOS / UEFI | Firmware that helps start compatible PCs. |
-| Secure Boot | Policy restricting which boot software can run. |
-| TPM | Security processor/module protecting certain data and measurements. |
+| Secure Boot | Policy restricting which boot software can run. [Microsoft: Secure Boot and Trusted Boot](https://learn.microsoft.com/en-us/windows/security/trusted-boot). |
+| TPM | Security processor/module protecting certain data and measurements. [Microsoft: TPM overview](https://learn.microsoft.com/en-us/windows/security/hardware-security/tpm/trusted-platform-module-overview). |
 | OEM | Manufacturer of the specific device or component. |
-| SHA-256 hash / digest | Fingerprint of bytes; matching hashes do not establish provenance. |
+| SHA-256 hash / digest | Fingerprint of bytes; matching hashes do not establish provenance. [Python hashlib reference](https://docs.python.org/3.12/library/hashlib.html). |
 | Digital signature | Cryptographic evidence about covered content and the signer, if verified appropriately. |
 | Advisory | Official security notice for a product or version. |
 | Baseline | Initial report for comparing later observations. |
 | Attestation | Evaluation of authenticated evidence against references and trust policy. FIB does not perform it. |
-| WSL / VM | Linux environment inside Windows or virtual machine; not a physical host firmware assessment. |
+| WSL / VM | Linux environment inside Windows or virtual machine; not a physical host firmware assessment. [Microsoft: comparison of WSL versions](https://learn.microsoft.com/en-us/windows/wsl/compare-versions). |
 | Fixture | Fictional data prepared for a test. |
 | Offline | No network services or physical-device queries during this testing phase. |
 | JSON | Structured text format used by reports; preserve its literal field names. |
@@ -91,7 +91,7 @@ only when necessary for a documented query, `SPECIALIST_OR_SEPARATELY_APPROVED_O
 | `PASS_SYNTHETIC_WORKSHOP_ONLY` | Fictional-data workshop completed. |
 | `STOP` | Stop and review the message; do not force privileges or results. |
 
-These are illustrative statuses of the unpublished research candidate; this preview contains no executable tools.
+These are illustrative statuses of the unpublished native research candidate. The public preview includes only the separate synthetic comparison program, not an executable device collector.
 An understood result matters more than a screen full of green indicators.
 
 [Home](../README.md) · [Español](glossary.es.md)

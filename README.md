@@ -12,6 +12,8 @@ Firmware is difficult to assess with ordinary operating-system tools. FIB explor
 
 ## Visual overview
 
+The four diagrams below are repository-local, conceptual SVG illustrations (English and Spanish variants); they are not vendor screenshots, official certification diagrams, or measured hardware evidence. The applicable conceptual guidance is [NIST SP 800-193](https://csrc.nist.gov/pubs/sp/800/193/final); FIB's review model is not a NIST certification.
+
 ![Hardware, firmware, operating system and applications are distinct layers.](media/layers.en.svg)
 
 ![Evidence scope and trust boundaries.](media/evidence.en.svg)
