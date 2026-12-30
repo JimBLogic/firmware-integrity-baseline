@@ -25,7 +25,7 @@ If two fields conflict, record both sources and do not guess the physical board 
 
 Start → Windows Security → Device security. The numbered callouts are **1. Core isolation**, **2. Security processor (TPM)** and **3. Secure Boot**. Review Secure Boot, Security processor and core isolation, where available. To inspect the TPM separately, search Start for **tpm.msc**; note the reported readiness/specification if visible. Do not select Clear TPM, change keys, or change firmware settings.
 
-A TPM being ready or Secure Boot being on is a reported configuration fact, not a clean-firmware certificate. A disabled or unsupported value is not a diagnosis of infection. [Windows Device Security](https://learn.microsoft.com/en-us/windows/security/threat-protection/device-guard/memory-integrity) · [Windows Secure Boot and Trusted Boot](https://learn.microsoft.com/en-us/windows/security/trusted-boot) · [How Windows uses the TPM](https://learn.microsoft.com/en-us/windows/security/information-protection/tpm/how-windows-uses-the-tpm).
+A TPM being ready or Secure Boot being on is a reported configuration fact, not a clean-firmware certificate. A disabled or unsupported value is not a diagnosis of infection. [Windows Device Security](https://learn.microsoft.com/en-us/windows/security/threat-protection/device-guard/memory-integrity) · [Windows Secure Boot and Trusted Boot](https://learn.microsoft.com/en-us/windows/security/operating-system-security/system-security/trusted-boot) · [How Windows uses the TPM](https://learn.microsoft.com/en-us/windows/security/hardware-security/tpm/how-windows-uses-the-tpm).
 
 ## 3. GPU, disks, and drivers are separate
 

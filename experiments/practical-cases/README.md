@@ -10,6 +10,8 @@ This program accepts no arguments. All observations, alerts and digest inputs ar
 
 Use Python **3.12** and a local copy of this repository, obtained from its [official project page](https://github.com/JimBLogic/firmware-integrity-baseline). From the repository root, confirm the runner file exists and the interpreter reports version 3.12 before continuing.
 
+First-time setup: on GitHub use **Code → Download ZIP**, extract the archive to a local folder, then open the folder containing `README.md` and `experiments/`. Open PowerShell (Windows) or Terminal (Linux) in that folder. No administrator mode is needed for this lab. The first Windows check must display `True`; Linux must display `Runner found`. In both cases the interpreter must report `Python 3.12.x`. If the file check or version fails, stop and fix the location or prerequisite using the guidance below.
+
 **Windows PowerShell** (with the Python launcher):
 
 ```powershell

@@ -21,7 +21,7 @@ systemd-detect-virt
 uname -m
 ```
 
-Un entorno invitado o contenedor describe su propia vista. Incluso `none` no es prueba independiente de hardware físico; utiliza el contexto de la instalación. **WSL2 es una máquina virtual gestionada:** para estudiar el anfitrión Windows, utiliza [la guía Windows](windows-review.es.md). [Referencia systemd-detect-virt (EN)](https://github.com/systemd/systemd/blob/main/man/systemd-detect-virt.xml) · [Comparativa WSL (EN)](https://learn.microsoft.com/en-us/windows/wsl/compare-versions/).
+Un entorno invitado o contenedor describe su propia vista. Incluso `none` no es prueba independiente de hardware físico; utiliza el contexto de la instalación. **WSL2 es una máquina virtual gestionada:** para estudiar el anfitrión Windows, utiliza [la guía Windows](windows-review.es.md). [Referencia systemd-detect-virt (EN)](https://github.com/systemd/systemd/blob/main/man/systemd-detect-virt.xml) · [Comparativa WSL (EN)](https://learn.microsoft.com/en-us/windows/wsl/compare-versions).
 
 ## 2. Debian nativo: observaciones de firmware y almacenamiento
 

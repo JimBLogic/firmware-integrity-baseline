@@ -10,6 +10,8 @@ Este programa no admite argumentos. Todas las observaciones, alertas y entradas 
 
 Utiliza Python **3.12** y una copia local de este repositorio, obtenida de la [página oficial del proyecto](https://github.com/JimBLogic/firmware-integrity-baseline). Desde la raíz del repositorio, confirma que existe el archivo de ejecución y que el intérprete muestra la versión 3.12 antes de continuar.
 
+Primera vez: en GitHub pulsa **Code → Download ZIP**, extrae el archivo en una carpeta local y abre la carpeta que contiene `README.md` y `experiments/`. Abre PowerShell (Windows) o la terminal (Linux) en esa carpeta. No necesitas permisos de administrador para este laboratorio. La primera comprobación de Windows debe mostrar `True`; la de Linux debe mostrar `Runner found` («Archivo encontrado»). En ambos casos el intérprete debe indicar `Python 3.12.x`. Si falla la comprobación del archivo o de la versión, detente y revisa la ubicación o el requisito con las indicaciones siguientes.
+
 **Windows PowerShell** (con el lanzador de Python):
 
 ```powershell
@@ -37,7 +39,7 @@ Lanzador opcional en un solo paso (comprueba Python 3.12, ejecuta las pruebas pr
 - Windows PowerShell: `& .\experiments\practical-cases\Run-PracticalCases.cmd` ([lanzador](Run-PracticalCases.cmd)).
 - Debian/Linux/WSL2: `sh experiments/practical-cases/run-practical-cases.sh` ([lanzador](run-practical-cases.sh)).
 
-Si falla un requisito o una prueba, el lanzador se detiene sin generar informe. Los avisos pueden salir por stderr; el JSON se imprime solo en stdout.
+Si falla un requisito o una prueba, el lanzador se detiene sin generar informe. Los avisos pueden aparecer en la salida de errores (`stderr`); el JSON se imprime solo en la salida estándar (`stdout`).
 
 Utiliza únicamente el comando correspondiente a tu intérprete.
 

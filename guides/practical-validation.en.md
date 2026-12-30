@@ -33,6 +33,26 @@ At that commit, the documentation checker read 28 Markdown files, 308 local refe
 
 The first hosted Windows run passed unit tests and the launcher's nested tests, then printed the expected argument refusal but the CI step returned failure. The correction made the PowerShell step explicitly exit successfully only after checking the intentional nonzero result and other assertions. GitHub documents its [PowerShell wrapper exit-code handling](https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax). Both subsequent runs passed without changing the lab policy or launcher. The first run is retained as historical evidence, not silently counted as success; an individual file can still identify its earlier commit and failed check.
 
+## Follow-up · three hosted architectures and launcher negatives
+
+[PR #5](https://github.com/JimBLogic/firmware-integrity-baseline/pull/5) merged at [ad46168](https://github.com/JimBLogic/firmware-integrity-baseline/commit/ad461682e3414805b55616d6c66ab2bb3b63c911). It introduced four additional executable launcher regression groups and added the [standard hosted Ubuntu ARM64 runner](https://docs.github.com/en/actions/reference/runners/github-hosted-runners), without changing the fixed case policy, source, fixtures or launchers.
+
+| Hosted environment | Python | Existing + cases + checks | Result |
+| --- | --- | --- | --- |
+| Ubuntu 24.04 x86_64 | 3.12.16 | 22 + 18 + 13 | 53/53 |
+| Ubuntu 24.04 aarch64 | 3.12.16 | 22 + 18 + 13 | 53/53 |
+| Windows AMD64 | 3.12.10 | 22 + 18 + 13 | 53/53 |
+
+All four new launcher regression groups ran on all three hosted systems, including the missing interpreter negative in a restricted child environment. The checks verify exact report output, no report on a controlled unit-test failure, explicit empty and invalid argument refusal, and unchanged temp caller/source files. No runtime was removed or installed by these tests. The CLI's canonical JSON digest remained pinned and passed on each platform. They do not inspect the reader's machine.
+
+[Candidate verification](https://github.com/JimBLogic/firmware-integrity-baseline/actions/runs/52856462195) · [Published main verification](https://github.com/JimBLogic/firmware-integrity-baseline/actions/runs/52856579556). ARM64 runner evidence is portability evidence for this Python software, **not** a physical Raspberry Pi validation. The tests use hosted virtual environments; the physical Q01–Q10 gates remain pending.
+
+## Final source and navigation review
+
+During the 30 December review, 60 distinct external documentation targets were checked before the final link normalization: 44 direct HTTP 200 responses and 14 HTTP 200 after redirects. Two Raspberry Pi official endpoints returned HTTP 403 to the direct client but their substantive official pages were readable via a separate web lookup ([documentation](https://www.raspberrypi.com/documentation/), [hardware guide](https://www.raspberrypi.com/documentation/computers/raspberry-pi.html)). No independently confirmed 404/410 was found. This is a point-in-time check, not an uptime guarantee; official sources can move or restrict automated clients. The final pass normalizes selected verified Microsoft redirects and uses the Spanish official pages where available.
+
+A separate beginner-reader review placed introductory concepts before exercises, preserved the optional terminal route, and clarified actual public output vocabulary versus historical research identifiers. The evidence table is now above the full visual gallery so readers can see limitations without scrolling through every illustration. No image, historical fixture or runtime policy was changed by these wording and navigation improvements.
+
 ## What remains unverified
 
 - Native physical Windows 11, Debian and Raspberry Pi checks Q01–Q10.

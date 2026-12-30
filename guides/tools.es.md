@@ -23,4 +23,4 @@ No instales todo. La ruta básica utiliza herramientas integradas. Descarga opci
 
 La lectura física de memoria flash, la validación de registros de arranque medido/atestación remota y la reparación de firmware requieren herramientas y conocimientos específicos, autorización y una referencia fiable. No se incluyen instrucciones de lectura física, acceso a secretos, desbloqueo, escritura o flasheo. Un PCR no es el hash bruto de toda la BIOS; una firma de un paquete no prueba qué bytes están instalados. Consulta la documentación del fabricante o un profesional.
 
-[NIST SP 800-193 — resiliencia de firmware (EN)](https://csrc.nist.gov/pubs/sp/800/193/final) · [Uso del TPM en Windows (EN)](https://learn.microsoft.com/en-us/windows/security/information-protection/tpm/how-windows-uses-the-tpm) · [Documentación LVFS (EN)](https://lvfs.readthedocs.io/en/latest/)
+[NIST SP 800-193 — resiliencia de firmware (EN)](https://csrc.nist.gov/pubs/sp/800/193/final) · [Uso del TPM en Windows (EN)](https://learn.microsoft.com/en-us/windows/security/hardware-security/tpm/how-windows-uses-the-tpm) · [Documentación LVFS (EN)](https://lvfs.readthedocs.io/en/latest/)

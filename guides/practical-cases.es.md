@@ -4,7 +4,9 @@
 
 **15–20 minutos · solo evidencia ficticia · sin instalaciones ni cambios en el dispositivo.**
 
-¿Sabes distinguir una observación útil de una prueba concluyente? En cada caso, lee la ficha de evidencia, elige una decisión y comprueba el razonamiento. Los ejemplos son inventados: no representan dispositivos reales, lanzamientos de fabricantes ni resultados de pruebas físicas. Identificamos los seis ejercicios de razonamiento como LESSON-01–06; complementan las pruebas automatizadas CASE-01–06, pero utilizan evidencia y numeración separadas (por ejemplo, LESSON-04 trata de Raspberry Pi, no del CASE-04 del laboratorio).
+¿Sabes distinguir una observación útil de una prueba concluyente? En cada caso, lee la ficha de evidencia, elige una decisión y comprueba el razonamiento. Los ejemplos son inventados: no representan dispositivos reales, versiones reales de fabricantes ni resultados de pruebas físicas. Identificamos los seis ejercicios de razonamiento como LESSON-01–06; complementan las pruebas automatizadas CASE-01–06, pero utilizan evidencia y numeración separadas (por ejemplo, LESSON-04 trata de Raspberry Pi, no del CASE-04 del laboratorio).
+
+¿Los términos son nuevos para ti? El **firmware** es el programa interno de una pieza; el **ámbito** indica de qué equipo o entorno procede un dato. Consulta BIOS, UEFI, TPM, WSL2 y EEPROM en el [glosario](glossary.es.md) o empieza por la [introducción de tres minutos](intro.es.md).
 
 ## Empieza por tres preguntas
 
@@ -43,7 +45,7 @@
 
 </details>
 
-Más información: [Revisión de Windows](windows-review.es.md), [Información del sistema](https://learn.microsoft.com/es-es/windows-server/administration/windows-commands/msinfo32) y [Arranque seguro y de confianza de Windows](https://learn.microsoft.com/es-es/windows/security/trusted-boot).
+Más información: [Revisión de Windows](windows-review.es.md), [Información del sistema](https://learn.microsoft.com/es-es/windows-server/administration/windows-commands/msinfo32) y [Arranque seguro y de confianza de Windows](https://learn.microsoft.com/es-es/windows/security/operating-system-security/system-security/trusted-boot).
 
 ## LESSON-02 · Dos versiones comunicadas del firmware difieren
 
@@ -83,7 +85,7 @@ Más información: [Procedencia de paquetes](package-review.es.md) y [NIST SP 80
 
 </details>
 
-Más información: [Revisión de Linux y Pi](linux-pi-review.es.md) y [Comparación de versiones de WSL de Microsoft](https://learn.microsoft.com/es-es/windows/wsl/compare-versions/).
+Más información: [Revisión de Linux y Pi](linux-pi-review.es.md) y [Comparación de versiones de WSL de Microsoft](https://learn.microsoft.com/es-es/windows/wsl/compare-versions).
 
 ## LESSON-04 · Raspberry Pi: falta una versión
 
@@ -171,6 +173,6 @@ No adjuntes identificadores reales de dispositivos ni registros sensibles al rep
 
 ¿Quieres reproducir pruebas de software? El [laboratorio sintético de casos fijos](../experiments/practical-cases/README.es.md) y el [experimento de comparación](../experiments/synthetic-comparison/README.es.md) se limitan a supuestos ficticios. Sus pruebas superadas demuestran el comportamiento del software, no hallazgos en dispositivos físicos. La validación nativa en Windows, Debian y Raspberry Pi sigue pendiente salvo que se registre por separado con evidencia.
 
-**¿Quieres profundizar?** [Cuatro retos de razonamiento avanzado](case-challenges.es.md) plantean ámbitos contradictorios, componentes mal identificados y límites de recuperación.
+**¿Quieres profundizar?** [Cuatro retos de razonamiento avanzado](case-challenges.es.md) plantean ámbitos distintos, componentes mal identificados y límites de recuperación.
 
 [Inicio](../README.es.md) · [Fuentes](sources.es.md) · [Glosario](glossary.es.md)

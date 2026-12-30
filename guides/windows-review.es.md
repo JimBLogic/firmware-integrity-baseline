@@ -25,7 +25,7 @@ Si dos campos discrepan, registra ambas fuentes y no adivines la revisión físi
 
 Inicio → Seguridad de Windows → Seguridad del dispositivo. Las indicaciones numeradas corresponden a **1. Aislamiento del núcleo**, **2. Procesador de seguridad (TPM)** y **3. Arranque seguro**. Revisa Arranque seguro, Procesador de seguridad y Aislamiento del núcleo, si aparecen. Para consultar el TPM, busca **tpm.msc** en Inicio; anota la preparación y especificación declaradas si se muestran. No elijas Borrar TPM ni cambies claves o ajustes de firmware.
 
-Que el TPM esté preparado o el Arranque seguro activo es un dato de configuración declarado, no una certificación de firmware limpio. Un estado desactivado o no compatible no diagnostica una infección. [Seguridad del dispositivo en Windows (EN)](https://learn.microsoft.com/en-us/windows/security/threat-protection/device-guard/memory-integrity) · [Arranque seguro de Windows (EN)](https://learn.microsoft.com/en-us/windows/security/trusted-boot) · [Uso del TPM en Windows (EN)](https://learn.microsoft.com/en-us/windows/security/information-protection/tpm/how-windows-uses-the-tpm).
+Que el TPM esté preparado o el Arranque seguro activo es un dato de configuración declarado, no una certificación de firmware limpio. Un estado desactivado o no compatible no diagnostica una infección. [Seguridad del dispositivo en Windows (EN)](https://learn.microsoft.com/en-us/windows/security/threat-protection/device-guard/memory-integrity) · [Arranque seguro de Windows (EN)](https://learn.microsoft.com/en-us/windows/security/operating-system-security/system-security/trusted-boot) · [Uso del TPM en Windows (EN)](https://learn.microsoft.com/en-us/windows/security/hardware-security/tpm/how-windows-uses-the-tpm).
 
 ## 3. GPU, discos y controladores son cosas distintas
 
@@ -38,7 +38,7 @@ Abre Administrador de dispositivos → Adaptadores de pantalla → adaptador cor
 
 [Ver ilustración a tamaño completo](../media/component-map.es.svg)
 
-Si tienes una GPU de sobremesa, comprueba el fabricante exacto de la tarjeta, modelo y revisión; una tarjeta de un ensamblador puede diferir del diseño de referencia. Si la herramienta oficial muestra VBIOS, consérvala como campo separado. No descargues ni instales una VBIOS por coincidir el nombre del chip. [Win32_VideoController](https://learn.microsoft.com/es-es/windows/win32/cimwin32prov/win32-videocontroller) · [Win32_DiskDrive](https://learn.microsoft.com/es-es/windows/desktop/CIMWin32Prov/win32-diskdrive).
+Si tienes una GPU de sobremesa, comprueba el fabricante exacto de la tarjeta, modelo y revisión; una tarjeta de un ensamblador puede diferir del diseño de referencia. Si la herramienta oficial muestra VBIOS, consérvala como campo separado. No descargues ni instales una VBIOS por coincidir el nombre del chip. [Win32_VideoController](https://learn.microsoft.com/es-es/windows/win32/cimwin32prov/win32-videocontroller) · [Win32_DiskDrive](https://learn.microsoft.com/es-es/windows/win32/cimwin32prov/win32-diskdrive).
 
 ## 4. PowerShell opcional (usuario estándar, local)
 
