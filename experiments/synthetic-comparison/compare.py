@@ -10,6 +10,7 @@ SCHEMA = "fib-synthetic-observation-v1"
 REPORT_SCHEMA = "fib-synthetic-comparison-v1"
 KIND = "synthetic-only"
 ID_PATTERN = re.compile(r"fixture-[a-z][a-z0-9-]{0,40}")
+VERSION_PATTERN = re.compile(r"fixture-v[1-9]\d{0,3}\.\d{1,4}\.\d{1,4}")
 TIME_PATTERN = re.compile(r"\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z")
 ALGORITHMS = {"sha256": 64, "sha512": 128}
 METHODS = {"synthetic-record-a", "synthetic-record-b"}
@@ -18,8 +19,8 @@ STATUSES = ("equal", "changed", "unknown", "incomparable",
             "missing-earlier", "missing-later")
 LIMIT_BYTES = 16_384
 FIXTURE_DIGESTS = {
-    "earlier.json": "eea4f8fb762f3d52a970b69a57b98251609b4d5ef0209a369b214ff448b2e7f3",
-    "later.json": "498a5095bc3db1cf952492b66bcbf5d5439c6c1ad74f2db4688e3b0deacf95fe",
+    "earlier.json": "6d66bb0756c94f11a91dd4822bded457d24247f6d6abab9feb672326d8c8feea",
+    "later.json": "1c934ff7b19fe594eb39e9494b9bb57a62b32d18deea4835496317aa39d80129",
 }
 
 
@@ -64,16 +65,17 @@ def _no_constant(_value):
 def validate_observation(value):
     """Validate an in-memory synthetic observation; returns validated timestamp."""
     _require(_exact_keys(value, {"schema", "kind", "observation_id",
-                                "observed_at", "components"}), "invalid observation fields")
+                                "observed_at", "subject_id", "components"}), "invalid observation fields")
     _require(value["schema"] == SCHEMA and value["kind"] == KIND,
              "unsupported synthetic schema or kind")
     _require(_ident(value["observation_id"]), "invalid fixture observation ID")
+    _require(_ident(value["subject_id"]), "invalid fixture subject ID")
     timestamp = _timestamp(value["observed_at"])
     rows = value["components"]
     _require(type(rows) is list and 0 < len(rows) <= 64, "invalid component list")
     seen = set()
     for row in rows:
-        _require(_exact_keys(row, {"id", "method", "scope", "algorithm", "state", "digest"}),
+        _require(_exact_keys(row, {"id", "method", "scope", "algorithm", "state", "digest", "version"}),
                  "invalid component fields")
         row_id = row["id"]
         _require(_ident(row_id), "invalid fixture component ID")
@@ -83,9 +85,12 @@ def validate_observation(value):
                              ("algorithm", ALGORITHMS), ("state", ("known", "unknown"))):
             _require(type(row[key]) is str and row[key] in choices, "invalid " + key)
         digest = row["digest"]
+        version = row["version"]
         if row["state"] == "unknown":
-            _require(digest is None, "unknown state must have null digest")
+            _require(digest is None and version is None, "unknown state must have null digest and version")
         else:
+            _require(type(version) is str and VERSION_PATTERN.fullmatch(version) is not None,
+                     "invalid fictional version")
             width = ALGORITHMS[row["algorithm"]]
             _require(type(digest) is str and re.fullmatch(r"[0-9a-f]{%d}" % width, digest)
                      is not None, "invalid fictional digest")
@@ -120,7 +125,9 @@ def compare(earlier, later):
     results = []
     counts = dict.fromkeys(STATUSES, 0)
     for row_id in sorted(a.keys() | b.keys()):
-        if row_id not in a:
+        if earlier["subject_id"] != later["subject_id"]:
+            status = "incomparable"
+        elif row_id not in a:
             status = "missing-earlier"
         elif row_id not in b:
             status = "missing-later"
@@ -131,15 +138,16 @@ def compare(earlier, later):
             elif left["state"] == "unknown" or right["state"] == "unknown":
                 status = "unknown"
             else:
-                status = "equal" if left["digest"] == right["digest"] else "changed"
+                status = ("equal" if left["digest"] == right["digest"] and
+                          left["version"] == right["version"] else "changed")
         counts[status] += 1
         results.append({"id": row_id, "status": status})
     return {
         "schema": REPORT_SCHEMA,
         "kind": KIND,
         "observations": {
-            "earlier": {k: earlier[k] for k in ("observation_id", "observed_at")},
-            "later": {k: later[k] for k in ("observation_id", "observed_at")},
+            "earlier": {k: earlier[k] for k in ("observation_id", "observed_at", "subject_id")},
+            "later": {k: later[k] for k in ("observation_id", "observed_at", "subject_id")},
         },
         "counts": counts,
         "results": results,
