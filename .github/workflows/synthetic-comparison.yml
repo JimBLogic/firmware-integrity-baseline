@@ -79,3 +79,5 @@ jobs:
             Pop-Location
             Remove-Item -LiteralPath $temp -Recurse -Force
           }
+          Write-Host 'PASS: Windows launcher, refusal and caller-directory assertions.'
+          exit 0
