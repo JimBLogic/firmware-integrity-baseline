@@ -23,4 +23,4 @@ Do not install everything. The basic route uses built-in facilities. Obtain opti
 
 Physical flash readback, validation of measured-boot records/remote attestation and firmware repair require specific tools, knowledge, authorization and trusted references. No physical acquisition, secret access, unlocking, write or flashing instructions are provided. A PCR is not the raw hash of the entire BIOS; a package signature does not establish which bytes are installed. Consult vendor documentation or a specialist.
 
-[NIST SP 800-193 — Platform Firmware Resiliency Guidelines](https://csrc.nist.gov/pubs/sp/800/193/final) · [How Windows uses the TPM](https://learn.microsoft.com/en-us/windows/security/information-protection/tpm/how-windows-uses-the-tpm) · [LVFS documentation](https://lvfs.readthedocs.io/en/latest/)
+[NIST SP 800-193 — Platform Firmware Resiliency Guidelines](https://csrc.nist.gov/pubs/sp/800/193/final) · [How Windows uses the TPM](https://learn.microsoft.com/en-us/windows/security/hardware-security/tpm/how-windows-uses-the-tpm) · [LVFS documentation](https://lvfs.readthedocs.io/en/latest/)

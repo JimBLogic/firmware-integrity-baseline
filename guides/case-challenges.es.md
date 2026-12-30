@@ -27,7 +27,7 @@ Dos informes ficticios contienen información distinta:
 
 </details>
 
-[Revisión del arranque de Windows](windows-review.es.md) · [Arranque seguro y de confianza de Microsoft](https://learn.microsoft.com/es-es/windows/security/trusted-boot)
+[Revisión del arranque de Windows](windows-review.es.md) · [Arranque seguro y de confianza de Microsoft](https://learn.microsoft.com/es-es/windows/security/operating-system-security/system-security/trusted-boot)
 
 ## CHALLENGE-02 · El controlador de la GPU no es su firmware
 

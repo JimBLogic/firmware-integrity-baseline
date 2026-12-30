@@ -27,7 +27,7 @@ Can you conclude the same thing about both systems? What additional evidence wou
 
 </details>
 
-[Windows startup review](windows-review.en.md) · [Microsoft Secure Boot and Trusted Boot](https://learn.microsoft.com/en-us/windows/security/trusted-boot)
+[Windows startup review](windows-review.en.md) · [Microsoft Secure Boot and Trusted Boot](https://learn.microsoft.com/en-us/windows/security/operating-system-security/system-security/trusted-boot)
 
 ## CHALLENGE-02 · GPU driver is not GPU firmware
 

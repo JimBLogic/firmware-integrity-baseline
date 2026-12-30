@@ -21,7 +21,7 @@ systemd-detect-virt
 uname -m
 ```
 
-A detected guest/container describes its own view. Even `none` is not independent proof of bare metal; use your installation context. **WSL2 is a managed VM:** to review the Windows host, use [Windows instructions](windows-review.en.md). [systemd-detect-virt reference](https://github.com/systemd/systemd/blob/main/man/systemd-detect-virt.xml) · [WSL version comparison](https://learn.microsoft.com/en-us/windows/wsl/compare-versions/).
+A detected guest/container describes its own view. Even `none` is not independent proof of bare metal; use your installation context. **WSL2 is a managed VM:** to review the Windows host, use [Windows instructions](windows-review.en.md). [systemd-detect-virt reference](https://github.com/systemd/systemd/blob/main/man/systemd-detect-virt.xml) · [WSL version comparison](https://learn.microsoft.com/en-us/windows/wsl/compare-versions).
 
 ## 2. Native Debian: firmware and storage observations
 

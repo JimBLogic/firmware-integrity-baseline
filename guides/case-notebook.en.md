@@ -2,11 +2,11 @@
 
 [Español](case-notebook.es.md) · [Home](../README.md) · [Practical lessons](practical-cases.en.md) · [Fixed case lab](../experiments/practical-cases/README.md) · [Local worksheet](worksheet.en.md)
 
-**15–20 minutes · fictional evidence only.** Practise the reasoning a junior defensive analyst needs to explain a finding without overclaiming it. Use the fixed cases, not your personal machine. No administrator access, equipment changes, network activity or sensitive data is required.
+**15–20 minutes · fictional evidence only.** Practise the reasoning a junior defensive analyst needs to explain a finding without overclaiming it. Use only fictional evidence, not your personal machine. No administrator access, equipment changes, network activity or sensitive data is required.
 
 ## Copyable worksheet
 
-Complete one worksheet per exercise, using its fixed case ID. Leave uncertain fields as unknown. Do not copy real logs, screenshots, identifiers or recovery keys. A physical-device review would require a separately authorized scope and the [private local worksheet](worksheet.en.md).
+Choose a `LESSON` (no terminal), `CHALLENGE` (no terminal) or `CASE` (optional software lab). Keep its exact identifier, and complete one copy of this worksheet for each exercise. Leave uncertain fields as unknown. Do not copy real logs, screenshots, identifiers or recovery keys. A physical-device review would require a separately authorized scope and the [private local worksheet](worksheet.en.md).
 
 | Field | Your notes |
 | --- | --- |
@@ -40,6 +40,13 @@ The distinction matters: [WSL 2 runs a Linux kernel inside a managed virtual mac
 
 Answer in five steps: scope → evidence → supported finding → uncertainty → safe next step. Then explain why a matching downloaded-file digest would not resolve the installed-firmware question.
 
+<details>
+<summary>Example interview answer</summary>
+
+The strings match, but they come from different contexts. I cannot compare them as a physical-host baseline or certify firmware. I would record both sources, identify what comparable authorized evidence is needed, and escalate a credible unresolved concern. A matching downloaded-file digest only supports agreement with the reference for that file. This is my reasoning in a fictional exercise, not a real incident I handled.
+
+</details>
+
 ## Self-assessment rubric (0–2 per criterion)
 
 | Criterion | 0 | 1 | 2 |
@@ -52,4 +59,4 @@ Answer in five steps: scope → evidence → supported finding → uncertainty �
 
 **This is a practice rubric, not a security score or professional accreditation.** Any unsafe action or unsupported conclusion must be corrected before treating the exercise as complete, regardless of the total. A good answer demonstrates reasoning, not real incident response or independent verification of installed-firmware integrity.
 
-Continue with [Windows review](windows-review.en.md), [Linux/Pi review](linux-pi-review.en.md), or [package review](package-review.en.md). Those guides have separate boundaries and prerequisites; no physical tests were executed by this worksheet. [Sources](sources.en.md).
+Try the [advanced reasoning challenges](case-challenges.en.md), or continue with [Windows review](windows-review.en.md), [Linux/Pi review](linux-pi-review.en.md), or [package review](package-review.en.md). Those guides have separate boundaries and prerequisites; no physical tests were executed by this worksheet. [Sources](sources.en.md).

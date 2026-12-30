@@ -14,7 +14,7 @@ resultado.** Esta página traduce su significado, no el formato de datos.
 | Firmware | Programa interno que gobierna una pieza. |
 | Driver / controlador | Programa que permite al sistema comunicarse con una pieza. |
 | BIOS / UEFI | Firmware que ayuda a iniciar un PC compatible. |
-| Secure Boot | Arranque seguro: política que restringe qué código puede arrancar. [Microsoft: arranque seguro y de confianza](https://learn.microsoft.com/es-es/windows/security/trusted-boot). |
+| Secure Boot | Arranque seguro: política que restringe qué código puede arrancar. [Microsoft: arranque seguro y de confianza](https://learn.microsoft.com/es-es/windows/security/operating-system-security/system-security/trusted-boot). |
 | TPM | Procesador/módulo de seguridad que protege ciertos datos y mediciones. [Microsoft: información general sobre TPM](https://learn.microsoft.com/es-es/windows/security/hardware-security/tpm/trusted-platform-module-overview). |
 | OEM | Fabricante del equipo o pieza concreta. |
 | Hash / digest SHA-256 | Huella digital de unos bytes; comparar dos huellas no demuestra procedencia. [Referencia de hashlib en Python](https://docs.python.org/es/3.12/library/hashlib.html). |
@@ -23,11 +23,35 @@ resultado.** Esta página traduce su significado, no el formato de datos.
 | Baseline | Informe inicial para comparar observaciones posteriores. |
 | Atestación | Evaluación de evidencia autenticada frente a referencias y una política de confianza. FIB no la realiza. |
 | WSL / VM | Entorno Linux dentro de Windows o máquina virtual; no equivale a consultar el firmware físico anfitrión. [Microsoft: comparación de versiones de WSL](https://learn.microsoft.com/es-es/windows/wsl/compare-versions). |
+| Ámbito | El dispositivo y entorno al que se refiere un dato, como un PC anfitrión, una máquina virtual invitada o un archivo. |
+| EEPROM | Memoria persistente regrabable; algunos modelos Raspberry Pi la usan para el cargador de arranque. [Documentación de hardware de Raspberry Pi](https://www.raspberrypi.com/documentation/computers/raspberry-pi.html) (EN). |
+| VBIOS | Firmware de la tarjeta gráfica; no es el controlador gráfico del sistema operativo. [Revisión de GPU](windows-review.es.md). |
 | Fixture | Dato ficticio preparado para una prueba. |
 | Offline | Sin consultar servicios de red ni dispositivos reales en esta fase de pruebas. |
 | JSON | Formato de texto estructurado de los informes; conserva sus campos literales. |
 
-## Resultado inicial
+## Resultados de los laboratorios ficticios publicados
+
+El [laboratorio de comparación](../experiments/synthetic-comparison/README.es.md) devuelve `equal`, `changed`, `unknown`, `incomparable`, `missing-earlier` o `missing-later`. Describen relaciones entre datos ficticios registrados, no el estado físico del firmware.
+
+El [laboratorio de casos prácticos fijos](../experiments/practical-cases/README.es.md) utiliza los resultados siguientes. `CASE-05` incluye tres ejemplos de huellas; sigue siendo un solo caso.
+
+| Valor literal | Significado |
+| --- | --- |
+| `reported_agreement` | Los datos comparables declarados coinciden. |
+| `reported_difference` | Los datos comparables declarados difieren; hay que revisar el contexto. |
+| `unknown` | No se dispone de un valor comparable. |
+| `incomparable` | Los contextos de la evidencia difieren, aunque por casualidad coincidan los datos. |
+| `training_digest_match` / `training_digest_mismatch` | Las huellas de textos fijos de formación coinciden / difieren. |
+| `reference_missing` | No hay referencia con la que comparar. |
+| `reported_difference_unresolved` | Diferencia declarada y alerta sin resolver; consultar a un especialista autorizado. |
+| `NOT_VERIFIED` | El informe no verifica el firmware instalado. |
+
+## Avanzado · vocabulario de la candidata de investigación no publicada
+
+Se conservan los siguientes identificadores ilustrativos para interpretar el diseño de investigación anterior. **No** son el resultado de ninguno de los dos laboratorios públicos ni implican que se haya publicado un recolector nativo de dispositivos.
+
+### Resultado inicial
 
 | Texto literal | Lectura |
 | --- | --- |
@@ -91,7 +115,7 @@ si la consulta documentada lo requiere, `SPECIALIST_OR_SEPARATELY_APPROVED_OEM_A
 | `PASS_SYNTHETIC_WORKSHOP_ONLY` | Taller con datos ficticios completado. |
 | `STOP` | Detente y revisa el mensaje; no fuerces permisos ni resultados. |
 
-Son estados ilustrativos de la candidata de investigación nativa aún no publicada. La vista previa pública incluye únicamente el programa independiente de comparación sintética, no un recolector ejecutable de dispositivos.
+La vista previa pública incluye los dos laboratorios sintéticos fijos, no un recolector ejecutable de dispositivos.
 Un resultado que se entiende bien es más útil que una pantalla con todos
 los indicadores en verde.
 

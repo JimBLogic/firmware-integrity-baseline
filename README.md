@@ -15,7 +15,7 @@
 
 Firmware is difficult to assess with ordinary operating-system tools. FIB explores how to document what a computer reports, compare observations over time and determine when to consult official manufacturer documentation or a specialist. It does not claim that a device is safe or infected.
 
-**Start here:** [Practical cases you can solve without a terminal](guides/practical-cases.en.md) · [Three-minute introduction](guides/intro.en.md) · [Glossary](guides/glossary.en.md).
+**New to firmware?** [Three-minute introduction](guides/intro.en.md). **Ready to practise?** [Practical cases you can solve without a terminal](guides/practical-cases.en.md) · [Glossary](guides/glossary.en.md).
 
 Learn to distinguish what you observed, what you verified and what you still do not know. The practical cases require no access to a device, installation, or configuration changes. They diagnose neither hardware nor software.
 
@@ -23,14 +23,28 @@ Learn to distinguish what you observed, what you verified and what you still do 
 
 | Path | Time | Outcome |
 | --- | --- | --- |
-| [Practical cases for everyone](guides/practical-cases.en.md) | At your pace | Decide what the fictional evidence can and cannot tell you. |
 | [Introduction for everyone](guides/intro.en.md) | 3 min | Distinguish firmware, software and uncertainty. |
-| [Optional fixed-case lab](experiments/practical-cases/README.md) | At your pace | Evaluate only the bundled fictional cases; no device access. |
+| [Practical cases for everyone](guides/practical-cases.en.md) | 15–20 min | Decide what the fictional evidence can and cannot tell you. |
+| [Optional fixed-case lab (Python 3.12)](experiments/practical-cases/README.md) | 5–10 min | Evaluate only the bundled fictional cases; no device access. |
 | [Case notebook and interview practice](guides/case-notebook.en.md) | 15–20 min | Document a fictional finding and explain its limits. |
 | [Advanced reasoning challenges](guides/case-challenges.en.md) | 10–15 min | Resolve conflicting evidence, without changing a device. |
 | [Reproducible synthetic comparison lab](experiments/synthetic-comparison/README.md) | 5–10 min | Compare fictional records; Python 3.12. |
 
-### Go deeper: manual review on your own device
+## What is and is not demonstrated
+
+[![Synthetic CI on main](https://github.com/JimBLogic/firmware-integrity-baseline/actions/workflows/synthetic-comparison.yml/badge.svg?branch=main)](https://github.com/JimBLogic/firmware-integrity-baseline/actions/workflows/synthetic-comparison.yml) · [Practical-case verification record](guides/practical-validation.en.md). This badge refers to synthetic software checks only.
+
+| Evidence | Status |
+| --- | --- |
+| Conceptual workflow and bilingual documentation | Published in this preview |
+| Public synthetic comparison | 22/22 offline unit tests and exact CLI report verified on Linux; 9 fictional results. [Evidence, commands and limits](experiments/synthetic-comparison/README.md) |
+| Practical cases and optional lab | Six beginner lessons, four advanced challenges; six fixed software cases. The full suite passed 53/53 tests per hosted platform (Ubuntu x64 / ARM64, Windows x64). [Case guide](guides/practical-cases.en.md) · [fixed-case lab](experiments/practical-cases/README.md). No measurement of a physical device. |
+| Earlier research candidate | 129 offline tests reported; 123,500 non-unique synthetic samples in a historical synthetic exercise. This publication does not independently reproduce those results. |
+| Windows 11 / Debian / Raspberry Pi physical-device checks Q01–Q10 | Pending |
+| Installed firmware authenticity, malicious persistence or absence of compromise | Not established |
+| Automated elevation, firmware flashing, repair or remediation | Not provided |
+
+## Go deeper: manual review on your own device
 
 | Path | Time | Outcome |
 | --- | --- | --- |
@@ -75,20 +89,6 @@ The four diagrams below are repository-local, conceptual SVG illustrations (Engl
 </picture>
 
 [Open full-size illustration](media/comparison.en.svg)
-
-## What is and is not demonstrated
-
-[![Synthetic CI on main](https://github.com/JimBLogic/firmware-integrity-baseline/actions/workflows/synthetic-comparison.yml/badge.svg?branch=main)](https://github.com/JimBLogic/firmware-integrity-baseline/actions/workflows/synthetic-comparison.yml) · [Practical-case verification record](guides/practical-validation.en.md). This badge refers to synthetic software checks only.
-
-| Evidence | Status |
-| --- | --- |
-| Conceptual workflow and bilingual documentation | Published in this preview |
-| Public synthetic comparison | 22/22 offline unit tests and exact CLI report verified on Linux; 9 fictional results. [Evidence, commands and limits](experiments/synthetic-comparison/README.md) |
-| Practical cases and optional lab | Six beginner lessons, four advanced challenges; six fixed software cases, 18/18 Linux unit tests. [Case guide](guides/practical-cases.en.md) · [fixed-case lab](experiments/practical-cases/README.md). No measurement of a physical device. |
-| Earlier research candidate | 129 offline tests reported; 123,500 non-unique synthetic samples in a historical synthetic exercise. This publication does not independently reproduce those results. |
-| Windows 11 / Debian / Raspberry Pi physical-device checks Q01–Q10 | Pending |
-| Installed firmware authenticity, malicious persistence or absence of compromise | Not established |
-| Automated elevation, firmware flashing, repair or remediation | Not provided |
 
 ## Intended next milestones
 

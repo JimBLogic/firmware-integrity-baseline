@@ -15,7 +15,7 @@
 
 El firmware es difícil de evaluar con las herramientas habituales del sistema operativo. FIB investiga cómo documentar lo que comunica un ordenador, comparar observaciones a lo largo del tiempo y determinar cuándo consultar documentación oficial del fabricante o a un especialista. No afirma que un dispositivo esté limpio ni infectado.
 
-**Empieza aquí:** [Casos prácticos que puedes resolver sin terminal](guides/practical-cases.es.md) · [Introducción de tres minutos](guides/intro.es.md) · [Glosario](guides/glossary.es.md).
+**¿No conoces el firmware?** [Introducción de tres minutos](guides/intro.es.md). **¿Quieres practicar?** [Casos prácticos que puedes resolver sin terminal](guides/practical-cases.es.md) · [Glosario](guides/glossary.es.md).
 
 Aprende a distinguir lo que has observado, lo que has verificado y lo que todavía no sabes. Los casos prácticos no requieren acceso a ningún dispositivo, instalaciones ni cambios de configuración. No diagnostican ni el hardware ni el software.
 
@@ -23,14 +23,28 @@ Aprende a distinguir lo que has observado, lo que has verificado y lo que todav�
 
 | Ruta | Tiempo | Resultado |
 | --- | --- | --- |
-| [Casos prácticos para todos](guides/practical-cases.es.md) | A tu ritmo | Distinguir qué demuestra la evidencia ficticia y qué no. |
 | [Introducción para cualquiera](guides/intro.es.md) | 3 min | Distinguir firmware, software e incertidumbre. |
-| [Laboratorio opcional de casos fijos](experiments/practical-cases/README.es.md) | A tu ritmo | Evaluar solo los casos ficticios incluidos; sin acceder al dispositivo. |
+| [Casos prácticos para todos](guides/practical-cases.es.md) | 15–20 min | Distinguir qué demuestra la evidencia ficticia y qué no. |
+| [Laboratorio opcional de casos fijos (Python 3.12)](experiments/practical-cases/README.es.md) | 5–10 min | Evaluar solo los casos ficticios incluidos; sin acceder al dispositivo. |
 | [Cuaderno de casos y práctica de entrevista](guides/case-notebook.es.md) | 15–20 min | Documenta un hallazgo ficticio y explica sus límites. |
 | [Retos de razonamiento avanzado](guides/case-challenges.es.md) | 10–15 min | Resolver evidencias contradictorias sin tocar un dispositivo. |
 | [Laboratorio reproducible de comparación sintética](experiments/synthetic-comparison/README.es.md) | 5–10 min | Comparación de registros ficticios; Python 3.12. |
 
-### Profundiza: revisión manual en tu propio dispositivo
+## Qué está demostrado y qué no
+
+[![CI sintética en main](https://github.com/JimBLogic/firmware-integrity-baseline/actions/workflows/synthetic-comparison.yml/badge.svg?branch=main)](https://github.com/JimBLogic/firmware-integrity-baseline/actions/workflows/synthetic-comparison.yml) · [Registro de verificación de casos prácticos](guides/practical-validation.es.md). Este indicador se refiere únicamente a pruebas sintéticas de software.
+
+| Evidencia | Estado |
+| --- | --- |
+| Flujo conceptual y documentación bilingüe | Publicados en esta vista previa |
+| Comparación sintética pública | 22/22 pruebas unitarias offline y salida exacta de CLI verificadas en Linux; 9 resultados ficticios. [Evidencia, comandos y límites](experiments/synthetic-comparison/README.es.md) |
+| Casos prácticos y laboratorio opcional | Seis lecciones iniciales, cuatro retos avanzados y seis casos fijos de software. La suite completa superó 53/53 pruebas por entorno alojado (Ubuntu x64 / ARM64 y Windows x64). [Guía de casos](guides/practical-cases.es.md) · [laboratorio fijo](experiments/practical-cases/README.es.md). Sin medición de equipos físicos. |
+| Candidata de investigación anterior | Se registraron 129 pruebas offline y 123.500 muestras sintéticas no únicas en un ejercicio histórico. Esta publicación no reproduce esos resultados de forma independiente. |
+| Comprobaciones físicas Q01–Q10 en Windows 11, Debian y Raspberry Pi | Pendientes |
+| Autenticidad del firmware instalado, persistencia maliciosa o ausencia de compromiso | No demostradas |
+| Elevación automática, flasheo, reparación o remediación | No se incluyen |
+
+## Profundiza: revisión manual en tu propio dispositivo
 
 | Ruta | Tiempo | Resultado |
 | --- | --- | --- |
@@ -40,7 +54,7 @@ Aprende a distinguir lo que has observado, lo que has verificado y lo que todav�
 
 [Herramientas gratuitas y abiertas](guides/tools.es.md) · [Ficha local de revisión](guides/worksheet.es.md) · [Fuentes y atribuciones](guides/sources.es.md)
 
-**Alcance didáctico:** casos prácticos, laboratorios sintéticos acotados y rutas de revisión manual, no un recolector nativo ni nuevas pruebas físicas. Las visuales con capturas oficiales identifican su procedencia y distinguen la captura del equipo propio. Los diagramas conceptuales siguen señalizados como tales.
+**Alcance didáctico:** casos prácticos, laboratorios sintéticos acotados y rutas de revisión manual, no un recolector nativo ni nuevas pruebas físicas. Las ilustraciones con capturas oficiales identifican su procedencia y distinguen la captura del equipo propio. Los diagramas conceptuales siguen señalizados como tales.
 
 ## Visión visual
 
@@ -75,20 +89,6 @@ Los cuatro diagramas siguientes son ilustraciones conceptuales SVG del repositor
 </picture>
 
 [Ver ilustración a tamaño completo](media/comparison.es.svg)
-
-## Qué está demostrado y qué no
-
-[![CI sintética en main](https://github.com/JimBLogic/firmware-integrity-baseline/actions/workflows/synthetic-comparison.yml/badge.svg?branch=main)](https://github.com/JimBLogic/firmware-integrity-baseline/actions/workflows/synthetic-comparison.yml) · [Registro de verificación de casos prácticos](guides/practical-validation.es.md). Este indicador se refiere únicamente a pruebas sintéticas de software.
-
-| Evidencia | Estado |
-| --- | --- |
-| Flujo conceptual y documentación bilingüe | Publicados en esta vista previa |
-| Comparación sintética pública | 22/22 pruebas unitarias offline y salida exacta de CLI verificadas en Linux; 9 resultados ficticios. [Evidencia, comandos y límites](experiments/synthetic-comparison/README.es.md) |
-| Casos prácticos y laboratorio opcional | Seis lecciones iniciales, cuatro retos avanzados y seis casos fijos de software; 18/18 pruebas unitarias en Linux. [Guía de casos](guides/practical-cases.es.md) · [laboratorio fijo](experiments/practical-cases/README.es.md). Sin medición de equipos físicos. |
-| Candidata de investigación anterior | Se registraron 129 pruebas offline y 123.500 muestras sintéticas no únicas en un ejercicio histórico. Esta publicación no reproduce esos resultados de forma independiente. |
-| Comprobaciones físicas Q01–Q10 en Windows 11, Debian y Raspberry Pi | Pendientes |
-| Autenticidad del firmware instalado, persistencia maliciosa o ausencia de compromiso | No demostradas |
-| Elevación automática, flasheo, reparación o remediación | No se incluyen |
 
 ## Próximos hitos previstos
 

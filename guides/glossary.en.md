@@ -14,7 +14,7 @@ their meaning; it does not change the data format.
 | Firmware | Internal software controlling a component. |
 | Driver | Software that lets the operating system communicate with a component. |
 | BIOS / UEFI | Firmware that helps start compatible PCs. |
-| Secure Boot | Policy restricting which boot software can run. [Microsoft: Secure Boot and Trusted Boot](https://learn.microsoft.com/en-us/windows/security/trusted-boot). |
+| Secure Boot | Policy restricting which boot software can run. [Microsoft: Secure Boot and Trusted Boot](https://learn.microsoft.com/en-us/windows/security/operating-system-security/system-security/trusted-boot). |
 | TPM | Security processor/module protecting certain data and measurements. [Microsoft: TPM overview](https://learn.microsoft.com/en-us/windows/security/hardware-security/tpm/trusted-platform-module-overview). |
 | OEM | Manufacturer of the specific device or component. |
 | SHA-256 hash / digest | Fingerprint of bytes; matching hashes do not establish provenance. [Python hashlib reference](https://docs.python.org/3.12/library/hashlib.html). |
@@ -23,11 +23,35 @@ their meaning; it does not change the data format.
 | Baseline | Initial report for comparing later observations. |
 | Attestation | Evaluation of authenticated evidence against references and trust policy. FIB does not perform it. |
 | WSL / VM | Linux environment inside Windows or virtual machine; not a physical host firmware assessment. [Microsoft: comparison of WSL versions](https://learn.microsoft.com/en-us/windows/wsl/compare-versions). |
+| Scope | The subject and environment an observation refers to, such as a PC host, virtual guest or file. |
+| EEPROM | Persistent rewritable memory; certain Raspberry Pi models use it for the bootloader. [Raspberry Pi hardware documentation](https://www.raspberrypi.com/documentation/computers/raspberry-pi.html). |
+| VBIOS | Firmware on a graphics board; not the operating system graphics driver. [GPU review](windows-review.en.md). |
 | Fixture | Fictional data prepared for a test. |
 | Offline | No network services or physical-device queries during this testing phase. |
 | JSON | Structured text format used by reports; preserve its literal field names. |
 
-## Initial result
+## Results from the published fictional labs
+
+The [comparison lab](../experiments/synthetic-comparison/README.md) emits `equal`, `changed`, `unknown`, `incomparable`, `missing-earlier` or `missing-later`. These describe relationships between fictional recorded values, not the physical state of firmware.
+
+The [fixed practical-case lab](../experiments/practical-cases/README.md) uses the following outcomes. `CASE-05` includes three digest examples; it is still one case.
+
+| Literal value | Meaning |
+| --- | --- |
+| `reported_agreement` | Comparable reported values agree. |
+| `reported_difference` | Comparable reported values differ; review context. |
+| `unknown` | A comparable value is unavailable. |
+| `incomparable` | Evidence contexts differ, even if values happen to agree. |
+| `training_digest_match` / `training_digest_mismatch` | Digests of fixed training text agree / differ. |
+| `reference_missing` | No comparison reference is present. |
+| `reported_difference_unresolved` | A reported difference and unresolved alert; seek authorized support. |
+| `NOT_VERIFIED` | The report does not verify installed firmware. |
+
+## Advanced · unpublished research-candidate vocabulary
+
+The following illustrative identifiers are retained for interpreting the earlier research design. They are **not** the output of either public fixed lab and do not imply that a native device collector has been released.
+
+### Initial result
 
 | Literal result | Meaning |
 | --- | --- |
@@ -91,7 +115,7 @@ only when necessary for a documented query, `SPECIALIST_OR_SEPARATELY_APPROVED_O
 | `PASS_SYNTHETIC_WORKSHOP_ONLY` | Fictional-data workshop completed. |
 | `STOP` | Stop and review the message; do not force privileges or results. |
 
-These are illustrative statuses of the unpublished native research candidate. The public preview includes only the separate synthetic comparison program, not an executable device collector.
+The public preview includes both fixed synthetic labs, not an executable device collector.
 An understood result matters more than a screen full of green indicators.
 
 [Home](../README.md) · [Español](glossary.es.md)

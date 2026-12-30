@@ -6,6 +6,8 @@
 
 Can you distinguish a useful observation from proof? In each case, read the evidence card, choose a decision and check the reasoning. The examples below are invented; they do not represent real devices, vendor releases or results of physical tests. The six human exercises are labeled LESSON-01–06; they complement the automated CASE-01–06 software tests, but use separate evidence and numbering (for example, LESSON-04 is about Raspberry Pi, not the lab’s CASE-04).
 
+New to the terms? **Firmware** is software inside a component; **scope** is the device or environment the observation came from. Look up BIOS, UEFI, TPM, WSL2 and EEPROM in the [glossary](glossary.en.md), or start with the [three-minute introduction](intro.en.md).
+
 ## Start with three questions
 
 ![Decision tree: different evidence contexts are incomparable; missing values within comparable contexts remain unknown; compare known values only. Agreement is not authentication.](../media/practical-decision.en.svg)
@@ -43,7 +45,7 @@ Can you distinguish a useful observation from proof? In each case, read the evid
 
 </details>
 
-Learn more: [Windows review](windows-review.en.md), [System Information](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/msinfo32) and [Microsoft Windows Secure Boot and Trusted Boot](https://learn.microsoft.com/en-us/windows/security/trusted-boot).
+Learn more: [Windows review](windows-review.en.md), [System Information](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/msinfo32) and [Microsoft Windows Secure Boot and Trusted Boot](https://learn.microsoft.com/en-us/windows/security/operating-system-security/system-security/trusted-boot).
 
 ## LESSON-02 · Two reported firmware versions differ
 
@@ -83,7 +85,7 @@ Learn more: [Package provenance](package-review.en.md) and [NIST SP 800-193 — 
 
 </details>
 
-Learn more: [Linux/Pi review](linux-pi-review.en.md) and [Microsoft's WSL version comparison](https://learn.microsoft.com/en-us/windows/wsl/compare-versions/).
+Learn more: [Linux/Pi review](linux-pi-review.en.md) and [Microsoft's WSL version comparison](https://learn.microsoft.com/en-us/windows/wsl/compare-versions).
 
 ## LESSON-04 · Raspberry Pi: a version is missing
 
