@@ -56,7 +56,7 @@ py -3.12 -B experiments/synthetic-comparison/compare.py
 py -3.12 -B -m unittest discover -s experiments/synthetic-comparison -p "test_*.py" -v
 ```
 
-El ejemplo no acepta argumentos de entrada. Los registros incluidos son la [observación anterior](fixtures/earlier.json) y la [posterior](fixtures/later.json). Consulta el [código de comparación](compare.py) y las [pruebas unitarias](test_compare.py). Si falla, investiga el motivo; no lo conviertas silenciosamente en un diagnóstico positivo.
+La interfaz CLI no acepta rutas personalizadas ni argumentos. Es una interfaz de datos de prueba fijos, no un aislamiento de seguridad; las funciones Python pueden llamarse con datos en memoria del esquema sintético. Los registros incluidos son la [observación anterior](fixtures/earlier.json) y la [posterior](fixtures/later.json). Consulta el [código de comparación](compare.py) y las [pruebas unitarias](test_compare.py). Si falla, investiga el motivo; no lo conviertas silenciosamente en un diagnóstico positivo.
 
 ## Resultado verificado · 30 de diciembre de 2026
 
