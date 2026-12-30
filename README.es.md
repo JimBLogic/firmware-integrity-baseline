@@ -78,6 +78,8 @@ Los cuatro diagramas siguientes son ilustraciones conceptuales SVG del repositor
 
 ## Qué está demostrado y qué no
 
+[![CI sintética en main](https://github.com/JimBLogic/firmware-integrity-baseline/actions/workflows/synthetic-comparison.yml/badge.svg?branch=main)](https://github.com/JimBLogic/firmware-integrity-baseline/actions/workflows/synthetic-comparison.yml) · [Registro de verificación de casos prácticos](guides/practical-validation.es.md). Este indicador se refiere únicamente a pruebas sintéticas de software.
+
 | Evidencia | Estado |
 | --- | --- |
 | Flujo conceptual y documentación bilingüe | Publicados en esta vista previa |

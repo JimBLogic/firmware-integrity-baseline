@@ -90,7 +90,7 @@ Verificado localmente en Linux x86_64 con Python 3.12.16: **18/18** [pruebas de 
 - SHA-256 exacto del JSON estructurado canónico (claves ordenadas, separadores compactos, codificación ASCII, sin salto de línea final):  
   `4519873052617550d7e1759278a46dd118166ab41b3beef6abb504ae45068ae2`
 
-Las pruebas unitarias comprueban esa huella sin depender de la sangría de la consola ni de los saltos de línea. Estas evidencias no demuestran un aislamiento general de seguridad, la ausencia de efectos en sistemas arbitrarios, ni una validación de dispositivos físicos Windows, Debian o Raspberry Pi. Consulta los [controles de integración continua](https://github.com/JimBLogic/firmware-integrity-baseline/actions) para las evidencias de los entornos alojados y el [estado general del proyecto](../../README.es.md#qué-está-demostrado-y-qué-no) para los hitos físicos.
+Las pruebas unitarias comprueban esa huella sin depender de la sangría de la consola ni de los saltos de línea. Estas evidencias no demuestran un aislamiento general de seguridad, la ausencia de efectos en sistemas arbitrarios, ni una validación de dispositivos físicos Windows, Debian o Raspberry Pi. Consulta el [registro fechado de verificación](../../guides/practical-validation.es.md) y los [controles de integración continua](https://github.com/JimBLogic/firmware-integrity-baseline/actions) para las evidencias de los entornos alojados y el [estado general del proyecto](../../README.es.md#qué-está-demostrado-y-qué-no) para los hitos físicos.
 
 ## Siguiente paso
 

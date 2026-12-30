@@ -78,6 +78,8 @@ The four diagrams below are repository-local, conceptual SVG illustrations (Engl
 
 ## What is and is not demonstrated
 
+[![Synthetic CI on main](https://github.com/JimBLogic/firmware-integrity-baseline/actions/workflows/synthetic-comparison.yml/badge.svg?branch=main)](https://github.com/JimBLogic/firmware-integrity-baseline/actions/workflows/synthetic-comparison.yml) · [Practical-case verification record](guides/practical-validation.en.md). This badge refers to synthetic software checks only.
+
 | Evidence | Status |
 | --- | --- |
 | Conceptual workflow and bilingual documentation | Published in this preview |
