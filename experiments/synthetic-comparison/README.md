@@ -56,7 +56,7 @@ py -3.12 -B experiments/synthetic-comparison/compare.py
 py -3.12 -B -m unittest discover -s experiments/synthetic-comparison -p "test_*.py" -v
 ```
 
-The example accepts no input arguments. The bundled records are [earlier](fixtures/earlier.json) and [later](fixtures/later.json). Inspect the [comparison code](compare.py) and [unit tests](test_compare.py). A failure must be investigated, not silently turned into a successful diagnosis.
+The CLI accepts no custom paths or arguments. This is a fixed-fixture interface, not a security sandbox; the Python functions can be called with in-memory synthetic-schema data. The bundled records are [earlier](fixtures/earlier.json) and [later](fixtures/later.json). Inspect the [comparison code](compare.py) and [unit tests](test_compare.py). A failure must be investigated, not silently turned into a successful diagnosis.
 
 ## Verified result · 30 December 2026
 
