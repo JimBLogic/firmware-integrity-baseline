@@ -67,4 +67,4 @@ If you want to explore further, [see the conceptual diagrams](../README.md#visua
 If you do not want to use a terminal, you do not need to run the lab:
 understanding these differences is already useful.
 
-[Home](../README.md) · [Glossary](glossary.en.md)
+[Try the fictional practice lab](../experiments/synthetic-comparison/README.md) · [Home](../README.md) · [Glossary](glossary.en.md)
