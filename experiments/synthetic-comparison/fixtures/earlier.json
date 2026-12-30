@@ -10,7 +10,8 @@
       "scope": "synthetic-scope-a",
       "algorithm": "sha256",
       "state": "known",
-      "digest": "1111111111111111111111111111111111111111111111111111111111111111"
+      "digest": "1111111111111111111111111111111111111111111111111111111111111111",
+      "version": "fixture-v1.0.0"
     },
     {
       "id": "fixture-changed",
@@ -18,7 +19,8 @@
       "scope": "synthetic-scope-a",
       "algorithm": "sha256",
       "state": "known",
-      "digest": "2222222222222222222222222222222222222222222222222222222222222222"
+      "digest": "2222222222222222222222222222222222222222222222222222222222222222",
+      "version": "fixture-v1.0.0"
     },
     {
       "id": "fixture-unknown",
@@ -26,7 +28,8 @@
       "scope": "synthetic-scope-a",
       "algorithm": "sha256",
       "state": "unknown",
-      "digest": null
+      "digest": null,
+      "version": null
     },
     {
       "id": "fixture-method",
@@ -34,7 +37,8 @@
       "scope": "synthetic-scope-a",
       "algorithm": "sha256",
       "state": "known",
-      "digest": "4444444444444444444444444444444444444444444444444444444444444444"
+      "digest": "4444444444444444444444444444444444444444444444444444444444444444",
+      "version": "fixture-v1.0.0"
     },
     {
       "id": "fixture-scope",
@@ -42,7 +46,8 @@
       "scope": "synthetic-scope-a",
       "algorithm": "sha256",
       "state": "known",
-      "digest": "5555555555555555555555555555555555555555555555555555555555555555"
+      "digest": "5555555555555555555555555555555555555555555555555555555555555555",
+      "version": "fixture-v1.0.0"
     },
     {
       "id": "fixture-algorithm",
@@ -50,7 +55,8 @@
       "scope": "synthetic-scope-a",
       "algorithm": "sha256",
       "state": "known",
-      "digest": "6666666666666666666666666666666666666666666666666666666666666666"
+      "digest": "6666666666666666666666666666666666666666666666666666666666666666",
+      "version": "fixture-v1.0.0"
     },
     {
       "id": "fixture-only-earlier",
@@ -58,7 +64,18 @@
       "scope": "synthetic-scope-a",
       "algorithm": "sha256",
       "state": "known",
-      "digest": "7777777777777777777777777777777777777777777777777777777777777777"
+      "digest": "7777777777777777777777777777777777777777777777777777777777777777",
+      "version": "fixture-v1.0.0"
+    },
+    {
+      "id": "fixture-version-only",
+      "method": "synthetic-record-a",
+      "scope": "synthetic-scope-a",
+      "algorithm": "sha256",
+      "state": "known",
+      "digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "version": "fixture-v1.0.0"
     }
-  ]
+  ],
+  "subject_id": "fixture-device-a"
 }
