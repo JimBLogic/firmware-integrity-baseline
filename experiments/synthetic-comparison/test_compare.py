@@ -24,7 +24,7 @@ class FixtureTests(unittest.TestCase):
         self.assertEqual(report["schema"], "fib-synthetic-comparison-v1")
         self.assertEqual(report["kind"], "synthetic-only")
         self.assertEqual(report["counts"], {
-            "equal": 1, "changed": 1, "unknown": 1, "incomparable": 3,
+            "equal": 1, "changed": 2, "unknown": 1, "incomparable": 3,
             "missing-earlier": 1, "missing-later": 1,
         })
         self.assertEqual(report["results"], [
@@ -36,17 +36,51 @@ class FixtureTests(unittest.TestCase):
             {"id": "fixture-only-later", "status": "missing-earlier"},
             {"id": "fixture-scope", "status": "incomparable"},
             {"id": "fixture-unknown", "status": "unknown"},
+            {"id": "fixture-version-only", "status": "changed"},
         ])
 
     def test_unknown_both_is_not_equal(self):
         a, b = deepcopy(self.earlier), deepcopy(self.later)
-        b["components"][2]["state"], b["components"][2]["digest"] = "unknown", None
+        b["components"][2]["state"], b["components"][2]["digest"], b["components"][2]["version"] = "unknown", None, None
         self.assertEqual(demo.compare(a,b)["counts"]["unknown"], 1)
 
     def test_known_zero_digest_is_not_unknown(self):
         a, b = deepcopy(self.earlier), deepcopy(self.later)
         a["components"][0]["digest"] = b["components"][0]["digest"] = "0"*64
         self.assertEqual(demo.compare(a,b)["counts"]["equal"], 1)
+
+
+    def test_same_digest_with_version_only_change_is_changed(self):
+        left = next(r for r in self.earlier["components"] if r["id"] == "fixture-version-only")
+        right = next(r for r in self.later["components"] if r["id"] == "fixture-version-only")
+        self.assertEqual(left["digest"], right["digest"])
+        self.assertNotEqual(left["version"], right["version"])
+        report = demo.compare(self.earlier, self.later)
+        self.assertIn({"id": "fixture-version-only", "status": "changed"}, report["results"])
+
+    def test_different_subjects_are_entirely_incomparable(self):
+        self.later["subject_id"] = "fixture-device-b"
+        report = demo.compare(self.earlier,self.later)
+        self.assertEqual(report["counts"]["incomparable"],9)
+        self.assertEqual(sum(report["counts"].values()),9)
+        self.assertTrue(all(row["status"]=="incomparable" for row in report["results"]))
+
+    def test_fictional_versions_only(self):
+        for bad in (None, "1.0.0", "fixture-v01.0.0", [], 4):
+            with self.subTest(bad=bad):
+                later = deepcopy(self.later)
+                later["components"][0]["version"] = bad
+                with self.assertRaises(demo.InvalidFixture):
+                    demo.compare(self.earlier,later)
+        unknown = self.earlier["components"][2]
+        unknown["version"] = "fixture-v1.0.0"
+        with self.assertRaises(demo.InvalidFixture):
+            demo.compare(self.earlier,self.later)
+
+    def test_invalid_fictional_subject_rejected(self):
+        self.later["subject_id"] = "real-device"
+        with self.assertRaises(demo.InvalidFixture):
+            demo.compare(self.earlier,self.later)
 
     def test_compared_input_is_not_mutated(self):
         a, b = deepcopy(self.earlier), deepcopy(self.later)
@@ -160,14 +194,14 @@ class FixtureTests(unittest.TestCase):
         expected = {
             "schema": "fib-synthetic-comparison-v1",
             "kind": "synthetic-only",
-            "counts": {"equal":1,"changed":1,"unknown":1,"incomparable":3,
+            "counts": {"equal":1,"changed":2,"unknown":1,"incomparable":3,
                        "missing-earlier":1,"missing-later":1},
             "fixture_sha256": {
-                "earlier.json":"eea4f8fb762f3d52a970b69a57b98251609b4d5ef0209a369b214ff448b2e7f3",
-                "later.json":"498a5095bc3db1cf952492b66bcbf5d5439c6c1ad74f2db4688e3b0deacf95fe"},
+                "earlier.json":"6d66bb0756c94f11a91dd4822bded457d24247f6d6abab9feb672326d8c8feea",
+                "later.json":"1c934ff7b19fe594eb39e9494b9bb57a62b32d18deea4835496317aa39d80129"},
             "observations": {
-                "earlier":{"observation_id":"fixture-observation-a","observed_at":"2026-01-01T10:00:00Z"},
-                "later":{"observation_id":"fixture-observation-b","observed_at":"2026-01-02T10:00:00Z"}},
+                "earlier":{"observation_id":"fixture-observation-a","observed_at":"2026-01-01T10:00:00Z","subject_id":"fixture-device-a"},
+                "later":{"observation_id":"fixture-observation-b","observed_at":"2026-01-02T10:00:00Z","subject_id":"fixture-device-a"}},
             "results":[
                 {"id":"fixture-algorithm","status":"incomparable"},
                 {"id":"fixture-changed","status":"changed"},
@@ -176,7 +210,8 @@ class FixtureTests(unittest.TestCase):
                 {"id":"fixture-only-earlier","status":"missing-later"},
                 {"id":"fixture-only-later","status":"missing-earlier"},
                 {"id":"fixture-scope","status":"incomparable"},
-                {"id":"fixture-unknown","status":"unknown"}],
+                {"id":"fixture-unknown","status":"unknown"},
+                {"id":"fixture-version-only","status":"changed"}],
         }
         self.assertEqual(p.stdout,json.dumps(expected,indent=2,sort_keys=True)+"\n")
         denied = subprocess.run([sys.executable,script,"--anything"],capture_output=True,text=True)
