@@ -68,4 +68,4 @@ Si te apetece seguir, [mira los diagramas conceptuales](../README.es.md#visión-
 quieres utilizar la terminal, no necesitas hacer el laboratorio: entender
 estas diferencias ya es útil.
 
-[Inicio](../README.es.md) · [Glosario](glossary.es.md)
+[Prueba el laboratorio ficticio](../experiments/synthetic-comparison/README.es.md) · [Inicio](../README.es.md) · [Glosario](glossary.es.md)
